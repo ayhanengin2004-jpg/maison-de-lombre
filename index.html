@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="az" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON DE L'OMBRE | Haute Parfumerie — 146 Ətir Kolleksiyası</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#080706',
+                        velvet: '#120C0D',
+                        burgundy: '#2A0D10',
+                        sakura: '#E8B4BC',
+                        gold: {
+                            light: '#E6C875',
+                            DEFAULT: '#C5A059',
+                            dark: '#8C6D32',
+                        },
+                        parchment: '#F4EFE6',
+                        bronze: '#9A8768'
+                    },
+                    fontFamily: {
+                        cinzel: ['"Cinzel"', 'serif'],
+                        cormorant: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #080706;
+            color: #F4EFE6;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .aristocrat-frame {
+            position: relative;
+            border: 1px solid rgba(197, 160, 89, 0.32);
+            background: linear-gradient(180deg, rgba(20, 15, 16, 0.92) 0%, rgba(9, 8, 7, 0.99) 100%);
+            transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .aristocrat-frame::before {
+            content: '';
+            position: absolute;
+            inset: 4px;
+            border: 1px solid rgba(232, 180, 188, 0.14);
+            pointer-events: none;
+            transition: border-color 0.35s ease;
+        }
+
+        .aristocrat-frame:hover {
+            border-color: rgba(197, 160, 89, 0.85);
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.95), 0 0 22px rgba(232, 180, 188, 0.12);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #D8B767 0%, #B89146 100%);
+            color: #080706;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            background: linear-gradient(135deg, #EBD085 0%, #C9A154 100%);
+            box-shadow: 0 0 22px rgba(197, 160, 89, 0.45);
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #080706; }
+        ::-webkit-scrollbar-thumb { background: #3D311E; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #C5A059; }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+    <!-- Üst Kampaniya Zolağı -->
+    <div class="bg-burgundy/95 border-b border-gold/30 text-center py-2 px-4 text-xs sm:text-sm tracking-widest uppercase font-cinzel text-gold-light">
+        <i class="fa-solid fa-crown mr-2 text-gold"></i>
+        İlk Ay Özəl Qiymətləri • 10 Alana 11-ci Hədiyyə • Bakı • Ümid Yolu
+    </div>
+
+    <!-- Naviqasiya -->
+    <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#" class="flex items-center gap-3 group">
+                    <div id="header-logo-box" class="w-12 h-12 rounded-full border border-gold/60 flex items-center justify-center bg-velvet overflow-hidden p-1"></div>
+                    <div>
+                        <span class="block font-cinzel text-base sm:text-xl tracking-[0.18em] text-parchment font-semibold">MAISON DE L'OMBRE</span>
+                        <span class="block font-cormorant italic text-xs tracking-[0.2em] text-sakura">Fransız & Yapon Zərafəti • 2026</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center space-x-6 text-xs uppercase tracking-[0.16em] text-parchment/80">
+                    <a href="#qiymetler" class="hover:text-gold transition-colors">Qiymətlər</a>
+                    <a href="#fesiller" class="hover:text-gold transition-colors">Fəsillər</a>
+                    <a href="#kataloq" class="hover:text-gold transition-colors">Kataloq (146)</a>
+                    <a href="#catdirilma" class="hover:text-gold transition-colors">Çatdırılma</a>
+                    <a href="#muraciet" class="hover:text-gold transition-colors">Müraciət</a>
+                </nav>
+
+                <div class="flex items-center gap-2.5">
+                    <button onclick="openBagModal()" class="relative border border-gold/70 text-gold hover:bg-gold hover:text-obsidian px-4 py-2.5 text-xs uppercase tracking-[0.15em] font-cinzel transition-all rounded-sm flex items-center gap-2">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="hidden sm:inline">Səbət</span>
+                        <span id="bag-count" class="bg-burgundy text-gold-light border border-gold/50 px-1.5 py-0.5 text-[10px] rounded-full font-sans font-bold">0</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="md:hidden text-gold p-2 focus:outline-none" aria-label="Menyu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-velvet border-b border-gold/30 px-6 py-4 space-y-3">
+            <a href="#qiymetler" class="block text-xs uppercase tracking-[0.2em] text-parchment hover:text-gold">Qiymətlər Cədvəli</a>
+            <a href="#fesiller" class="block text-xs uppercase tracking-[0.2em] text-parchment hover:text-gold">4 Fəsil Kolleksiyası</a>
+            <a href="#kataloq" class="block text-xs uppercase tracking-[0.2em] text-parchment hover:text-gold">Kataloq (146 Ətir)</a>
+            <a href="#catdirilma" class="block text-xs uppercase tracking-[0.2em] text-parchment hover:text-gold">Çatdırılma və 10% Ön Ödəniş</a>
+            <a href="#muraciet" class="block text-xs uppercase tracking-[0.2em] text-parchment hover:text-gold">İrad, Təklif və Əməkdaşlıq</a>
+        </div>
+    </header>
+
+    <!-- HERO BÖLMƏSİ -->
+    <section class="relative py-16 sm:py-24 overflow-hidden border-b border-gold/20" style="background: radial-gradient(circle at center, rgba(42, 13, 16, 0.48) 0%, rgba(8, 7, 6, 0.99) 78%);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 border border-gold/40 bg-obsidian/80 rounded-full">
+                        <span class="w-2 h-2 rounded-full bg-sakura"></span>
+                        <span class="font-cinzel text-[11px] tracking-[0.22em] text-gold uppercase">Bakı • Ümid Yolu • 146 Ətir</span>
+                    </div>
+
+                    <h1 class="font-cinzel text-3xl sm:text-5xl lg:text-6xl font-normal leading-tight text-parchment">
+                        Fransız və Yapon Zərafətinə <br>
+                        <span class="italic font-cormorant text-gold-light text-4xl sm:text-6xl lg:text-7xl">Siz Də Sahib Olun</span>
+                    </h1>
+
+                    <p class="font-cormorant text-xl sm:text-2xl text-parchment/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        5ml-dən 100ml-ə qədər həcm seçimləri, ilk aya özəl kampaniya qiymətləri, 10 alana 11-ci hədiyyə imkanı və fəsillərə bölünmüş 146 ətirlik kolleksiya.
+                    </p>
+
+                    <div class="pt-3 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#kataloq" class="btn-gold w-full sm:w-auto px-8 py-4 text-xs uppercase font-cinzel rounded-sm text-center">
+                            Kataloqa Keç (146 Ətir)
+                        </a>
+                        <a href="#fesiller" class="w-full sm:w-auto px-8 py-4 border border-gold/60 text-parchment hover:border-gold hover:text-gold text-xs uppercase tracking-[0.18em] font-cinzel transition-all rounded-sm text-center">
+                            Fəsillərə Görə Seç
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 flex justify-center">
+                    <div onclick="openDetailModal(46)" class="cursor-pointer aristocrat-frame p-7 rounded-t-full max-w-sm w-full text-center relative">
+                        <div id="hero-logo-visual" class="w-24 h-24 mx-auto mb-2"></div>
+                        <div id="hero-bottle-showcase" class="w-40 h-52 mx-auto flex items-center justify-center"></div>
+                        <h3 class="font-cinzel text-lg text-parchment mt-2">MAISON DE L'OMBRE</h3>
+                        <p class="font-cormorant italic text-sakura text-base">Bakı • Ümid Yolu</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QİYMƏT CƏDVƏLİ VƏ 10+1 KAMPANİYASI -->
+    <section id="qiymetler" class="py-20 bg-velvet border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">İlk Ay Kampaniya Qiymətləri</span>
+                <h2 class="font-cinzel text-3xl sm:text-4xl text-parchment mt-3">Həcmlər və Qiymət Cədvəli</h2>
+                <div class="w-24 h-[1px] bg-gold mx-auto my-5"></div>
+                <p class="font-cormorant text-xl text-parchment/80">
+                    Bütün aşağıdakı qiymətlər ilk aya özəldir. Hər hansı ətirdən 10 ədəd alanda <strong class="text-sakura">11-ci hədiyyə</strong> olunur.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+                <div class="aristocrat-frame p-6 rounded-sm text-center">
+                    <span class="font-cinzel text-sm text-gold uppercase tracking-wider">5 ML</span>
+                    <p class="font-cinzel text-2xl text-parchment mt-2">2.50 AZN</p>
+                    <p class="text-xs text-sakura mt-1">İlk ay qiyməti</p>
+                    <p class="text-xs text-bronze mt-3 border-t border-gold/15 pt-2">Sonradan: 3 – 7 AZN (ətirə görə)</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm text-center">
+                    <span class="font-cinzel text-sm text-gold uppercase tracking-wider">10 ML</span>
+                    <p class="font-cinzel text-2xl text-parchment mt-2">5 AZN</p>
+                    <p class="text-xs text-sakura mt-1">İlk ay qiyməti</p>
+                    <p class="text-xs text-bronze mt-3 border-t border-gold/15 pt-2">Sonradan: 6 AZN</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm text-center">
+                    <span class="font-cinzel text-sm text-gold uppercase tracking-wider">30 ML</span>
+                    <p class="font-cinzel text-2xl text-parchment mt-2">10 AZN</p>
+                    <p class="text-xs text-sakura mt-1">İlk ay qiyməti</p>
+                    <p class="text-xs text-bronze mt-3 border-t border-gold/15 pt-2">Sonradan: 15 AZN</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm text-center">
+                    <span class="font-cinzel text-sm text-gold uppercase tracking-wider">50 ML</span>
+                    <p class="font-cinzel text-2xl text-parchment mt-2">25 AZN</p>
+                    <p class="text-xs text-sakura mt-1">İlk ay qiyməti</p>
+                    <p class="text-xs text-bronze mt-3 border-t border-gold/15 pt-2">Sonradan: 30 AZN</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm text-center">
+                    <span class="font-cinzel text-sm text-gold uppercase tracking-wider">100 ML</span>
+                    <p class="font-cinzel text-2xl text-parchment mt-2">60 AZN</p>
+                    <p class="text-xs text-sakura mt-1">50 – 60 AZN aralığı</p>
+                    <p class="text-xs text-bronze mt-3 border-t border-gold/15 pt-2">Sabit kolleksiya həcmi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 FƏSİL BÖLMƏSİ (QIŞ/DEKABR, PAYIZ, YAY, BAHAR) -->
+    <section id="fesiller" class="py-20 bg-obsidian border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-sakura uppercase">Mövsümi Seçim Bələdçisi</span>
+                <h2 class="font-cinzel text-3xl sm:text-4xl text-parchment mt-3">Fəsillərə Görə Ətirlər</h2>
+                <div class="w-24 h-[1px] bg-gold mx-auto my-5"></div>
+                <p id="season-description" class="font-cormorant text-xl text-parchment/80"></p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button data-season="winter" class="season-tab bg-gold text-obsidian font-cinzel text-xs uppercase tracking-wider px-5 py-2.5 rounded-sm font-semibold">
+                    Qış / Dekabr
+                </button>
+                <button data-season="autumn" class="season-tab border border-gold/35 text-parchment hover:border-gold font-cinzel text-xs uppercase tracking-wider px-5 py-2.5 rounded-sm">
+                    Payız
+                </button>
+                <button data-season="summer" class="season-tab border border-gold/35 text-parchment hover:border-gold font-cinzel text-xs uppercase tracking-wider px-5 py-2.5 rounded-sm">
+                    Yay
+                </button>
+                <button data-season="spring" class="season-tab border border-gold/35 text-parchment hover:border-gold font-cinzel text-xs uppercase tracking-wider px-5 py-2.5 rounded-sm">
+                    Bahar
+                </button>
+            </div>
+
+            <div id="season-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- BÜTÜN 146 ƏTİR KATALOQU -->
+    <section id="kataloq" class="py-20 bg-obsidian relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Catalogue Complet • № 001 – 146</span>
+                <h2 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl text-parchment mt-3">Bütün 146 Ətir Kataloqu</h2>
+                <div class="w-24 h-[1px] bg-gold mx-auto my-5"></div>
+                <p class="font-cormorant text-xl text-parchment/80">
+                    Hər kartda həcmi seçib səbətə ata və ya flakonun üzərinə klikləyib notlarına baxa bilərsiniz.
+                </p>
+            </div>
+
+            <div class="aristocrat-frame p-5 sm:p-6 rounded-sm mb-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+                    <div class="lg:col-span-4 relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gold/70 text-sm"></i>
+                        <input
+                            type="text"
+                            id="search-input"
+                            placeholder="Ətir adı, brend və ya nömrə yazın..."
+                            class="w-full bg-velvet border border-gold/35 focus:border-gold text-parchment pl-11 pr-4 py-3 text-sm rounded-sm focus:outline-none placeholder:text-bronze/70"
+                        >
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-wrap items-center justify-center lg:justify-start gap-2" id="filter-buttons">
+                        <button data-filter="all" class="filter-btn bg-gold text-obsidian font-cinzel text-xs uppercase tracking-wider px-3.5 py-2.5 rounded-sm font-semibold transition-all">
+                            Hamısı (146)
+                        </button>
+                        <button data-filter="qadin" class="filter-btn border border-gold/35 text-parchment hover:border-gold font-cinzel text-xs uppercase tracking-wider px-3.5 py-2.5 rounded-sm transition-all">
+                            Qadın
+                        </button>
+                        <button data-filter="kisi" class="filter-btn border border-gold/35 text-parchment hover:border-gold font-cinzel text-xs uppercase tracking-wider px-3.5 py-2.5 rounded-sm transition-all">
+                            Kişi
+                        </button>
+                        <button data-filter="uniseks" class="filter-btn border border-gold/35 text-parchment hover:border-gold font-cinzel text-xs uppercase tracking-wider px-3.5 py-2.5 rounded-sm transition-all">
+                            Uniseks
+                        </button>
+                        <button data-filter="serq" class="filter-btn border border-gold/35 text-parchment hover:border-gold font-cinzel text-xs uppercase tracking-wider px-3.5 py-2.5 rounded-sm transition-all">
+                            Şərq
+                        </button>
+                    </div>
+
+                    <div class="lg:col-span-3">
+                        <select id="catalog-season-filter" class="w-full bg-velvet border border-gold/35 focus:border-gold text-parchment px-3.5 py-3 text-xs font-cinzel uppercase tracking-wider rounded-sm focus:outline-none">
+                            <option value="all">Bütün Fəsillər</option>
+                            <option value="winter">Qış / Dekabr</option>
+                            <option value="autumn">Payız</option>
+                            <option value="summer">Yay</option>
+                            <option value="spring">Bahar</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mt-4 pt-3 border-t border-gold/15 flex flex-wrap items-center justify-between text-xs text-bronze gap-2">
+                    <span id="results-counter">Göstərilir: 24 / 146 ətir</span>
+                    <button id="toggle-all-btn" onclick="toggleShowAll()" class="text-gold hover:underline font-cinzel uppercase tracking-wider">
+                        Bütün 146 ətri birdən göstər ↓
+                    </button>
+                </div>
+            </div>
+
+            <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+
+            <div id="load-more-wrapper" class="mt-12 text-center">
+                <button onclick="loadMorePerfumes()" class="border border-gold text-gold hover:bg-gold hover:text-obsidian px-10 py-3.5 text-xs uppercase tracking-[0.2em] font-cinzel transition-all rounded-sm">
+                    Daha Çox Ətir Göstər (+24)
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÇATDIRILMA VƏ 10% ÖN ÖDƏNİŞ ŞƏRTLƏRİ -->
+    <section id="catdirilma" class="py-20 bg-velvet border-y border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="font-cinzel text-xs tracking-[0.3em] text-gold uppercase">Çatdırılma və Təsdiq Şərtləri</span>
+                <h2 class="font-cinzel text-3xl sm:text-4xl text-parchment mt-3">Çatdırılma Tarifləri və 10% Ön Ödəniş</h2>
+                <div class="w-24 h-[1px] bg-gold mx-auto my-5"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="aristocrat-frame p-6 rounded-sm">
+                    <span class="font-cinzel text-xs text-sakura uppercase tracking-wider">Məhəmmədli Kəndi İçi</span>
+                    <p class="font-cinzel text-2xl text-gold mt-2">Pulsuz</p>
+                    <p class="text-sm text-parchment/80 mt-2">Məhəmmədli kəndi daxilində çatdırılma ödənişsizdir.</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm">
+                    <span class="font-cinzel text-xs text-sakura uppercase tracking-wider">Binalar</span>
+                    <p class="font-cinzel text-2xl text-gold mt-2">2 AZN</p>
+                    <p class="text-sm text-parchment/80 mt-2">Bina ünvanlarına çatdırılma haqqı 2 manatdır.</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm">
+                    <span class="font-cinzel text-xs text-sakura uppercase tracking-wider">Koroğlu və Ulduz</span>
+                    <p class="font-cinzel text-2xl text-gold mt-2">2 AZN</p>
+                    <p class="text-sm text-parchment/80 mt-2">Koroğlu və Ulduz metrostansiyalarına çatdırılma 2 manatdır.</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm">
+                    <span class="font-cinzel text-xs text-sakura uppercase tracking-wider">Digər Metrolar</span>
+                    <p class="font-cinzel text-2xl text-gold mt-2">3 – 4 AZN</p>
+                    <p class="text-sm text-parchment/80 mt-2">Məsafəyə görə dəyişir (maksimum 3–4 manat).</p>
+                </div>
+            </div>
+
+            <div class="mt-8 aristocrat-frame p-6 rounded-sm border-gold/50">
+                <p class="font-cormorant text-xl text-parchment leading-relaxed">
+                    <strong class="font-cinzel text-sm text-gold uppercase tracking-wider mr-2">Vacib Qeyd:</strong>
+                    Çatdırılma ətrin qiymətinə daxil deyil. Sifarişin dəqiqləşdirilməsi və təsdiqlənməsi üçün <strong>ətrin ümumi məbləğinin 10%-i öncədən ödənilməlidir</strong>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- İRAD, TƏKLİF VƏ ƏMƏKDAŞLIQ BÖLMƏSİ -->
+    <section id="muraciet" class="py-20 bg-obsidian">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="aristocrat-frame p-8 sm:p-10 rounded-sm">
+                <div class="text-center mb-8">
+                    <span class="font-cinzel text-xs tracking-[0.28em] text-sakura uppercase">Əlaqə və Tərəfdaşlıq</span>
+                    <h2 class="font-cinzel text-2xl sm:text-4xl text-parchment mt-2">İrad, Təklif və Əməkdaşlıq</h2>
+                    <p class="font-cormorant text-lg sm:text-xl text-parchment/80 mt-2">
+                        Fikirlərinizi, irad və təkliflərinizi və ya əməkdaşlıq müraciətinizi birbaşa WhatsApp və ya e-poçt (<span class="text-gold">Maisondelombre7@gmail.com</span>) vasitəsilə göndərə bilərsiniz.
+                    </p>
+                </div>
+
+                <form id="feedback-form" onsubmit="submitFeedback(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block font-cinzel text-xs text-gold uppercase tracking-wider mb-1.5">Adınız və Soyadınız</label>
+                            <input type="text" id="fb-name" required placeholder="Adınız" class="w-full bg-velvet border border-gold/35 focus:border-gold text-parchment px-4 py-3 text-sm rounded-sm focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block font-cinzel text-xs text-gold uppercase tracking-wider mb-1.5">Müraciət Növü</label>
+                            <select id="fb-type" class="w-full bg-velvet border border-gold/35 focus:border-gold text-parchment px-4 py-3 text-sm rounded-sm focus:outline-none">
+                                <option value="Təklif">Təklif</option>
+                                <option value="İrad">İrad</option>
+                                <option value="Əməkdaşlıq">Əməkdaşlıq</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block font-cinzel text-xs text-gold uppercase tracking-wider mb-1.5">Əlaqə Nömrəsi və ya E-poçt</label>
+                        <input type="text" id="fb-contact" required placeholder="+994 ... və ya e-poçt" class="w-full bg-velvet border border-gold/35 focus:border-gold text-parchment px-4 py-3 text-sm rounded-sm focus:outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block font-cinzel text-xs text-gold uppercase tracking-wider mb-1.5">Mesajınız</label>
+                        <textarea id="fb-message" rows="4" required placeholder="İrad, təklif və ya əməkdaşlıq detallarını yazın..." class="w-full bg-velvet border border-gold/35 focus:border-gold text-parchment px-4 py-3 text-sm rounded-sm focus:outline-none"></textarea>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <button type="submit" class="btn-gold flex-1 py-3.5 px-6 text-xs uppercase font-cinzel rounded-sm">
+                            <i class="fa-brands fa-whatsapp mr-1.5 text-base"></i> WhatsApp ilə Göndər
+                        </button>
+                        <button type="button" onclick="sendFeedbackByEmail()" class="flex-1 border border-gold/70 text-gold hover:bg-gold hover:text-obsidian py-3.5 px-6 text-xs uppercase font-cinzel rounded-sm transition-all">
+                            <i class="fa-regular fa-envelope mr-1.5"></i> Gmail ilə Göndər
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="elaqe" class="bg-velvet pt-16 pb-12 border-t border-gold/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-12 border-b border-gold/20">
+                <div class="aristocrat-frame p-6 rounded-sm">
+                    <span class="font-cinzel text-[11px] tracking-[0.22em] text-gold uppercase block mb-2">
+                        <i class="fa-solid fa-location-dot mr-1.5"></i> Ünvan və Sifariş Xətti
+                    </span>
+                    <p class="font-cinzel text-base text-parchment">Bakı • Ümid Yolu</p>
+                    <p id="display-order-phone" class="font-cinzel text-lg text-gold-light mt-2"></p>
+                    <p class="text-xs text-bronze mt-1">E-poçt: Maisondelombre7@gmail.com</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm">
+                    <span class="font-cinzel text-[11px] tracking-[0.22em] text-sakura uppercase block mb-2">
+                        <i class="fa-solid fa-headset mr-1.5"></i> Müştəri Xidmətləri
+                    </span>
+                    <p class="font-cinzel text-base text-parchment">Ayxan bəy</p>
+                    <p id="display-support-phone" class="font-cinzel text-lg text-gold mt-2"></p>
+                    <p class="text-xs text-bronze mt-1">Hər hansı problem və ya sual yarandıqda əlaqə saxlayın.</p>
+                </div>
+
+                <div class="aristocrat-frame p-6 rounded-sm flex flex-col justify-between">
+                    <div>
+                        <span class="font-cinzel text-[11px] tracking-[0.22em] text-gold uppercase block mb-2">
+                            MAISON DE L'OMBRE • 2026
+                        </span>
+                        <p class="font-cormorant italic text-lg text-parchment/90">
+                            Fransız və yapon zərafətinə siz də sahib olun.
+                        </p>
+                    </div>
+                    <button onclick="openBagModal()" class="btn-gold mt-4 py-2.5 px-4 text-xs uppercase font-cinzel rounded-sm">
+                        Sifariş Pəncərəsini Aç
+                    </button>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-bronze tracking-widest gap-4">
+                <span>© 2026 MAISON DE L'OMBRE • BAKI • ÜMİD YOLU</span>
+                <span>Maisondelombre7@gmail.com</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ƏTİR DETAL MODALI -->
+    <div id="detail-modal" onclick="if(event.target===this) closeDetailModal()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4">
+        <div class="aristocrat-frame w-full max-w-xl p-6 sm:p-8 rounded-sm relative bg-obsidian">
+            <button onclick="closeDetailModal()" class="absolute top-4 right-4 text-bronze hover:text-gold text-xl p-2" aria-label="Bağla">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
+                <div class="sm:col-span-5 flex flex-col items-center justify-center bg-velvet/80 border border-gold/20 p-4 rounded-sm">
+                    <span id="modal-code" class="font-cinzel text-xs text-gold tracking-widest mb-2">#001</span>
+                    <div id="modal-bottle-art" class="w-36 h-48 flex items-center justify-center"></div>
+                    <span id="modal-season-badge" class="mt-2 px-3 py-0.5 border border-sakura/40 text-[10px] font-cinzel text-sakura uppercase"></span>
+                </div>
+
+                <div class="sm:col-span-7 space-y-4">
+                    <div>
+                        <span id="modal-category" class="font-cinzel text-[11px] uppercase tracking-[0.2em] text-gold"></span>
+                        <h3 id="modal-name" class="font-cinzel text-2xl text-parchment mt-1"></h3>
+                        <p id="modal-brand" class="font-cormorant italic text-lg text-gold-light"></p>
+                    </div>
+
+                    <div class="border-y border-gold/20 py-3 space-y-2 text-xs">
+                        <p><span class="text-gold font-cinzel uppercase">Üst Notlar:</span> <span id="modal-top" class="text-parchment/90"></span></p>
+                        <p><span class="text-gold font-cinzel uppercase">Orta Notlar:</span> <span id="modal-heart" class="text-parchment/90"></span></p>
+                        <p><span class="text-gold font-cinzel uppercase">Baza Notlar:</span> <span id="modal-base" class="text-parchment/90"></span></p>
+                    </div>
+
+                    <div>
+                        <label class="block text-[10px] uppercase tracking-wider text-bronze mb-1.5">Həcm seçin (İlk ay qiyməti)</label>
+                        <select id="modal-volume-select" onchange="updateModalPrice()" class="w-full bg-velvet border border-gold/40 text-parchment px-3 py-2 text-xs font-cinzel rounded-sm">
+                            <option value="5ml">5 ML — 2.50 AZN (Sonra: 3–7 AZN)</option>
+                            <option value="10ml">10 ML — 5 AZN (Sonra: 6 AZN)</option>
+                            <option value="30ml" selected>30 ML — 10 AZN (Sonra: 15 AZN)</option>
+                            <option value="50ml">50 ML — 25 AZN (Sonra: 30 AZN)</option>
+                            <option value="100ml">100 ML — 60 AZN</option>
+                        </select>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 pt-1">
+                        <div>
+                            <span class="block text-[10px] uppercase tracking-wider text-bronze">Seçilən Qiymət</span>
+                            <span id="modal-selected-price" class="font-cinzel text-lg text-gold font-semibold">10 AZN</span>
+                        </div>
+                        <button id="modal-add-btn" class="btn-gold px-4 py-3 text-xs uppercase font-cinzel rounded-sm">
+                            + Səbətə At
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SİFARİŞ PƏNCƏRƏSİ (SƏBƏT MODALI) -->
+    <div id="bag-modal" onclick="if(event.target===this) closeBagModal()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4">
+        <div class="aristocrat-frame w-full max-w-lg p-6 sm:p-8 rounded-sm relative bg-obsidian">
+            <button onclick="closeBagModal()" class="absolute top-4 right-4 text-bronze hover:text-gold text-xl p-2" aria-label="Bağla">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center mb-5">
+                <span class="font-cinzel text-[11px] tracking-[0.25em] text-gold uppercase">Sifariş Xülasəsi</span>
+                <h3 class="font-cinzel text-2xl text-parchment mt-1">Seçilmiş Ətirlər</h3>
+            </div>
+
+            <div id="bag-items-list" class="max-h-52 overflow-y-auto space-y-2.5 pr-1 mb-5"></div>
+
+            <div id="bag-summary-box" class="border-t border-gold/25 pt-4 space-y-3 text-xs">
+                <div>
+                    <label class="block font-cinzel text-[11px] text-gold uppercase tracking-wider mb-1">Çatdırılma Üsulu</label>
+                    <select id="delivery-select" onchange="renderBagSummary()" class="w-full bg-velvet border border-gold/35 text-parchment px-3 py-2 text-xs rounded-sm">
+                        <option value="0">Məhəmmədli kəndi içi — Pulsuz (0 AZN)</option>
+                        <option value="2">Binalar — 2 AZN</option>
+                        <option value="2">Koroğlu / Ulduz metrosu — 2 AZN</option>
+                        <option value="3.5">Digər metrolar (məsafəyə görə 3–4 AZN) — 3.50 AZN</option>
+                    </select>
+                </div>
+
+                <div class="bg-velvet/90 border border-gold/25 p-3.5 rounded-sm space-y-1.5">
+                    <div class="flex justify-between text-parchment/85">
+                        <span>Ətirlərin məbləği:</span>
+                        <span id="summary-items-total" class="font-cinzel text-gold">0.00 AZN</span>
+                    </div>
+                    <div class="flex justify-between text-parchment/85">
+                        <span>Çatdırılma haqqı:</span>
+                        <span id="summary-delivery" class="font-cinzel text-gold">0.00 AZN</span>
+                    </div>
+                    <div class="flex justify-between text-sakura">
+                        <span>10+1 Hədiyyə kampaniyası:</span>
+                        <span id="summary-gifts" class="font-cinzel">0 ədəd hədiyyə</span>
+                    </div>
+                    <div class="flex justify-between border-t border-gold/20 pt-2 text-sm font-cinzel text-parchment">
+                        <span>Yekun məbləğ:</span>
+                        <span id="summary-grand-total" class="text-gold font-semibold">0.00 AZN</span>
+                    </div>
+                    <div class="flex justify-between text-gold-light pt-1">
+                        <span>Təsdiq üçün 10% ön ödəniş:</span>
+                        <span id="summary-deposit" class="font-cinzel font-semibold">0.00 AZN</span>
+                    </div>
+                </div>
+
+                <div class="p-3 bg-velvet border border-gold/35 rounded-sm text-center">
+                    <span class="block text-[10px] font-cinzel uppercase tracking-wider text-bronze">Sifariş Əlaqə Nömrəsi</span>
+                    <span id="bag-order-phone-text" class="font-cinzel text-sm text-gold font-semibold"></span>
+                </div>
+
+                <button onclick="sendOrderToWhatsApp()" class="w-full btn-gold py-3.5 text-xs uppercase font-cinzel rounded-sm">
+                    <i class="fa-brands fa-whatsapp mr-1.5 text-base"></i> Sifarişi WhatsApp-a Ötür
+                </button>
+
+                <div class="text-center">
+                    <button onclick="clearBag()" class="text-xs text-bronze hover:text-gold underline font-cinzel uppercase tracking-wider">
+                        Səbəti Təmizlə
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const SITE_CONFIG = {
+            brandName: "MAISON DE L'OMBRE",
+            location: "Bakı • Ümid Yolu",
+            email: "Maisondelombre7@gmail.com",
+            orderPhoneDisplay: "+994 051 981 84 71",
+            orderWhatsApp: "994519818471",
+            supportName: "Ayxan bəy",
+            supportPhoneDisplay: "+994 051 859 81 59",
+            logoUrl: "1000274379.jpg"
+        };
+
+        const VOLUME_PRICES_FIRST_MONTH = {
+            "5ml": { label: "5 ML", price: 2.50 },
+            "10ml": { label: "10 ML", price: 5.00 },
+            "30ml": { label: "30 ML", price: 10.00 },
+            "50ml": { label: "50 ML", price: 25.00 },
+            "100ml": { label: "100 ML", price: 60.00 }
+        };
+
+        const rawCatalog = [
+            { id: 1, name: "Chanel Chance", brand: "Chanel", cat: "qadin", shape: "round", liquid: "#E8B878", cap: "silver", notes: ["Çəhrayı istiot", "Yasəmən", "Ağ müşk"] },
+            { id: 2, name: "Chanel Coco Mademoiselle", brand: "Chanel", cat: "qadin", shape: "square_classic", liquid: "#E5A584", cap: "gold", notes: ["Portağal", "Türk qızılgülü", "Paçuli"] },
+            { id: 3, name: "Chanel Égoïste", brand: "Chanel", cat: "kisi", shape: "square_classic", liquid: "#9C5A25", cap: "black", notes: ["Qızılgül ağacı", "Darçın", "Səndəl ağacı"] },
+            { id: 4, name: "Chanel Chance Eau Tendre", brand: "Chanel", cat: "qadin", shape: "round", liquid: "#F2B6C6", cap: "silver", notes: ["Heyva, Qreypfrut", "Sümbül, Yasəmən", "İris, Müşk"] },
+            { id: 5, name: "Chanel Allure Homme Sport", brand: "Chanel", cat: "kisi", shape: "arch_tall", liquid: "#B8C4CC", cap: "black", notes: ["Dəniz notları", "Aldehidlər", "Tonka paxlası"] },
+            { id: 6, name: "Bleu de Chanel", brand: "Chanel", cat: "kisi", shape: "square_classic", liquid: "#13294B", cap: "black", notes: ["Berqamot, Nanə", "Zəncəfil", "Buxur, Sidr"] },
+            { id: 7, name: "Lacoste Pour Femme", brand: "Lacoste", cat: "qadin", shape: "arch_tall", liquid: "#E8D3B9", cap: "silver", notes: ["Frezia, Bənövşə", "Heliotrop", "Zamşa, Səndəl"] },
+            { id: 8, name: "Lacoste Red (Style in Play)", brand: "Lacoste", cat: "kisi", shape: "arch_tall", liquid: "#9E1B24", cap: "black", notes: ["Yaşıl alma", "Şam ağacı", "Paçuli, Vetiver"] },
+            { id: 9, name: "Lacoste Essential", brand: "Lacoste", cat: "kisi", shape: "square_classic", liquid: "#68A357", cap: "silver", notes: ["Berqamot, Pomidor yarpağı", "Qara istiot, Qızılgül", "Səndəl ağacı"] },
+            { id: 10, name: "Trussardi Donna", brand: "Trussardi", cat: "qadin", shape: "square_classic", liquid: "#F5EFE6", cap: "gold", notes: ["Yuzu, Limon", "Portağal çiçəyi", "Vanil, Səndəl"] },
+            { id: 11, name: "Trussardi My Name", brand: "Trussardi", cat: "qadin", shape: "round", liquid: "#F0C9D1", cap: "gold", notes: ["Ağ bənövşə", "Yasəmən, Lilak", "Müşk, Kəhrəba"] },
+            { id: 12, name: "Trussardi My Land", brand: "Trussardi", cat: "kisi", shape: "square_classic", liquid: "#A66A38", cap: "black", notes: ["Yaşıl mandarin", "Lavanda, Bənövşə", "Dəri, Kaşmir"] },
+            { id: 13, name: "Trussardi Uomo", brand: "Trussardi", cat: "kisi", shape: "square_classic", liquid: "#1C1A19", cap: "gold", notes: ["Limon, Muskat", "Bənövşə, Ətirşah", "Dəri, Palıd mamırı"] },
+            { id: 14, name: "Gucci Rush", brand: "Gucci", cat: "qadin", shape: "private_blend", liquid: "#C81D25", cap: "black", notes: ["Şaftalı, Qardeniya", "Keşniş, Qızılgül", "Paçuli, Vanil"] },
+            { id: 15, name: "Gucci Flora", brand: "Gucci", cat: "qadin", shape: "royal_amphora", liquid: "#F3D098", cap: "gold", notes: ["Pion, Sitrus", "Osmanthus, Qızılgül", "Səndəl, Paçuli"] },
+            { id: 16, name: "Carolina Herrera 212 VIP", brand: "Carolina Herrera", cat: "qadin", shape: "arch_tall", liquid: "#D9B46A", cap: "gold", notes: ["Rom, Marakuya", "Qardeniya, Müşk", "Vanil, Tonka"] },
+            { id: 17, name: "Kenzo Pour Homme", brand: "Kenzo", cat: "kisi", shape: "arch_tall", liquid: "#1D4E68", cap: "black", notes: ["Dəniz mehi", "Şam ağacı, Adaçayı", "Səndəl, Sidr"] },
+            { id: 18, name: "Givenchy Ange ou Démon", brand: "Givenchy", cat: "qadin", shape: "royal_amphora", liquid: "#2B1E34", cap: "black", notes: ["Zəfəran, Kəklikotu", "Zanbaq, Orxideya", "Tonka, Palıd"] },
+            { id: 19, name: "Cacharel Amor Amor", brand: "Cacharel", cat: "qadin", shape: "round", liquid: "#B51A2B", cap: "silver", notes: ["Qara qarağat, Portağal", "Ərik, Qızılgül", "Vanil, Tonka"] },
+            { id: 20, name: "Giorgio Armani Sì", brand: "Giorgio Armani", cat: "qadin", shape: "arch_tall", liquid: "#E2A78F", cap: "black", notes: ["Qara qarağat nektarı", "May qızılgülü", "Vanil, Paçuli"] },
+            { id: 21, name: "Armani Because It's You", brand: "Giorgio Armani", cat: "qadin", shape: "round", liquid: "#E8B298", cap: "gold", notes: ["Moruq, Neroli", "Qızılgül absolütü", "Vanil, Müşk"] },
+            { id: 22, name: "Giorgio Armani My Way", brand: "Giorgio Armani", cat: "qadin", shape: "square_classic", liquid: "#F2A8B8", cap: "gold", notes: ["Berqamot, Portağal çiçəyi", "Tuberoza, Yasəmən", "Madaqaskar vanili"] },
+            { id: 23, name: "Giorgio Armani Code", brand: "Giorgio Armani", cat: "kisi", shape: "arch_tall", liquid: "#181C24", cap: "black", notes: ["Berqamot, Limon", "Zeytun çiçəyi, Anis", "Dəri, Tütün, Tonka"] },
+            { id: 24, name: "Giorgio Armani Acqua di Giò", brand: "Giorgio Armani", cat: "kisi", shape: "arch_tall", liquid: "#D6E4E5", cap: "silver", notes: ["Laym, Dəniz notları", "Yasəmən, Rozmarin", "Ağ müşk, Sidr"] },
+            { id: 25, name: "Yves Rocher Evidence", brand: "Yves Rocher", cat: "qadin", shape: "arch_tall", liquid: "#F2D1D9", cap: "silver", notes: ["Rəvənd yarpağı", "Dəməşq qızılgülü", "Paçuli, Ağ müşk"] },
+            { id: 26, name: "Oriflame Lucia", brand: "Oriflame", cat: "qadin", shape: "royal_amphora", liquid: "#F4E4A8", cap: "gold", notes: ["Maqnoliya, Sarmaşıq", "Yasəmən, Bənövşə", "Şaftalı, Səndəl"] },
+            { id: 27, name: "Chloé Eau de Parfum", brand: "Chloé", cat: "qadin", shape: "square_classic", liquid: "#EED2B8", cap: "silver", notes: ["Pion, Liçi", "Qızılgül, Maqnoliya", "Virciniya sidri, Ənbər"] },
+            { id: 28, name: "Lanvin Marry Me", brand: "Lanvin", cat: "qadin", shape: "round", liquid: "#E6B8D4", cap: "silver", notes: ["Acı portağal, Şaftalı", "Yasəmən, Maqnoliya", "Müşk, Sidr"] },
+            { id: 29, name: "Fendi Fan di Fendi", brand: "Fendi", cat: "qadin", shape: "square_classic", liquid: "#D9A441", cap: "gold", notes: ["Armud, Qara qarağat", "Dəməşq qızılgülü", "Yumşaq dəri, Paçuli"] },
+            { id: 30, name: "Dior Fahrenheit", brand: "Christian Dior", cat: "kisi", shape: "arch_tall", liquid: "#B83B1E", cap: "black", notes: ["Siciliya mandarini", "Bənövşə yarpağı", "Dəri, Vetiver, Ənbər"] },
+            { id: 31, name: "Dior J'adore", brand: "Christian Dior", cat: "qadin", shape: "royal_amphora", liquid: "#E8C374", cap: "gold", notes: ["Armud, Qovun", "Yasəmən, Qızılgül", "Müşk, Vanil, Sidr"] },
+            { id: 32, name: "Dior Sauvage", brand: "Christian Dior", cat: "kisi", shape: "round", liquid: "#152238", cap: "black", notes: ["Kalabriya berqamot", "Siçuan istiotu", "Ambroksan, Sidr"] },
+            { id: 33, name: "Dior Homme Sport", brand: "Christian Dior", cat: "kisi", shape: "square_classic", liquid: "#DCE3E8", cap: "black", notes: ["Limon, Berqamot", "Elemi, Çəhrayı istiot", "Ağac notları, Buxur"] },
+            { id: 34, name: "Nasomatto Narcotic V.", brand: "Nasomatto", cat: "qadin", shape: "private_blend", liquid: "#D99B82", cap: "wood", notes: ["Ağ tuberoza", "Yasəmən", "Zanbaq, Ədviyyatlar"] },
+            { id: 35, name: "Escentric Molecules 02", brand: "Escentric Molecules", cat: "uniseks", shape: "square_classic", liquid: "#E8ECEF", cap: "silver", notes: ["Təmiz Ambroksan", "Mineral kəhrəba", "Dəri istiliyi"] },
+            { id: 36, name: "Creed Aventus", brand: "Creed", cat: "kisi", shape: "royal_amphora", liquid: "#232528", cap: "silver", notes: ["Ananas, Berqamot", "Tozağacı, Paçuli", "Palıd mamırı, Ənbər"] },
+            { id: 37, name: "Orto Parisi Megamare", brand: "Orto Parisi", cat: "uniseks", shape: "private_blend", liquid: "#2A5C5A", cap: "silver", notes: ["Dəniz yosunu, Duz", "Kalon, Berqamot", "Ambroksan, Sidr"] },
+            { id: 38, name: "Xerjoff More Than Words", brand: "Xerjoff", cat: "uniseks", shape: "royal_amphora", liquid: "#6E1E2A", cap: "gold", notes: ["Meyvəli notlar", "Şərq qızılgülü", "Ud ağacı, Ənbər"] },
+            { id: 39, name: "Nasomatto Black Afgano", brand: "Nasomatto", cat: "uniseks", shape: "private_blend", liquid: "#1C1715", cap: "wood", notes: ["Yaşıl notlar", "Qəhvə, Tütün, Qətran", "Ud ağacı, Buxur"] },
+            { id: 40, name: "Captain Black", brand: "Captain Black", cat: "kisi", shape: "private_blend", liquid: "#5C2C16", cap: "gold", notes: ["Albalı tütünü", "Darçın, Mixək", "Vanil, Palıd ağacı"] },
+            { id: 41, name: "YSL Black Opium", brand: "Yves Saint Laurent", cat: "qadin", shape: "square_classic", liquid: "#1F141E", cap: "black", notes: ["Armud, Çəhrayı istiot", "Qara qəhvə, Yasəmən", "Vanil, Paçuli, Sidr"] },
+            { id: 42, name: "Sospiro Accento", brand: "Sospiro", cat: "uniseks", shape: "royal_amphora", liquid: "#4B245E", cap: "gold", notes: ["Ananas, Sümbül", "İris, Yasəmən", "Müşk, Ənbər, Vetiver"] },
+            { id: 43, name: "Sospiro Erba Pura", brand: "Sospiro", cat: "uniseks", shape: "royal_amphora", liquid: "#2A7B76", cap: "gold", notes: ["Siciliya sitrusları", "Aralıq dənizi meyvələri", "Ağ müşk, Madaqaskar vanili"] },
+            { id: 44, name: "Roberto Verino", brand: "Roberto Verino", cat: "qadin", shape: "arch_tall", liquid: "#E6D2A2", cap: "gold", notes: ["Mandarin, Berqamot", "Ağ çiçəklər", "Səndəl, Müşk"] },
+            { id: 45, name: "Antonio Banderas Blue", brand: "Antonio Banderas", cat: "kisi", shape: "square_classic", liquid: "#2980B9", cap: "silver", notes: ["Qovun, Nanə", "Dəniz suyu, Yaşıl alma", "Kəhrəba, Palıd mamırı"] },
+            { id: 46, name: "Baccarat Rouge 540", brand: "Maison Francis Kurkdjian", cat: "uniseks", shape: "crystal_decanter", liquid: "#B8292F", cap: "gold", notes: ["Zəfəran, Yasəmən", "Kəhrəba ağacı", "Küknar qətranı, Sidr"] },
+            { id: 47, name: "Louis Vuitton L'Immensité", brand: "Louis Vuitton", cat: "kisi", shape: "arch_tall", liquid: "#D4A76A", cap: "black", notes: ["Qreypfrut, Zəncəfil", "Su notları, Rozmarin", "Ambroksan, Ənbər"] },
+            { id: 48, name: "Lanvin Éclat d'Arpège", brand: "Lanvin", cat: "qadin", shape: "round", liquid: "#C9A0DC", cap: "silver", notes: ["Yaşıl lilak, Petitgrain", "Şaftalı çiçəyi, Yaşıl çay", "Ağ sidr, Müşk"] },
+            { id: 49, name: "Lanvin Éclat Pour Homme", brand: "Lanvin", cat: "kisi", shape: "square_classic", liquid: "#8FA8C8", cap: "silver", notes: ["Laym, Mandarin", "Bənövşə yarpağı, Rozmarin", "Sidr, Müşk"] },
+            { id: 50, name: "Davidoff Cool Water", brand: "Davidoff", cat: "kisi", shape: "arch_tall", liquid: "#1B6CA8", cap: "black", notes: ["Dəniz suyu, Nanə", "Lavanda, Səndəl", "Müşk, Tütün, Sidr"] },
+            { id: 51, name: "Ajmal Amber Wood", brand: "Ajmal", cat: "uniseks", shape: "private_blend", liquid: "#6B3410", cap: "gold", notes: ["Alma, Ağ istiot, Hil", "Sidr, İris kökü", "Kəhrəba ağacı, Paçuli"] },
+            { id: 52, name: "Remy Latour Cigar", brand: "Remy Latour", cat: "kisi", shape: "arch_tall", liquid: "#7A3E18", cap: "gold", notes: ["Gavalı, Ananas, Berqamot", "Yasəmən, Dəfnə yarpağı", "Kuba tütünü, Paçuli"] },
+            { id: 53, name: "Alfred Dunhill Desire", brand: "Dunhill", cat: "kisi", shape: "arch_tall", liquid: "#A61C24", cap: "silver", notes: ["Qırmızı alma, Limon", "Qızılgül, Paçuli", "Vanil, Müşk"] },
+            { id: 54, name: "Azzaro Chrome", brand: "Azzaro", cat: "kisi", shape: "square_classic", liquid: "#7FB3D5", cap: "silver", notes: ["Limon, Rozmarin", "Yasəmən, Siklamen", "Palıd mamırı, Müşk"] },
+            { id: 55, name: "Excite by Dima Bilan", brand: "Oriflame", cat: "kisi", shape: "square_classic", liquid: "#4A90E2", cap: "silver", notes: ["Berqamot, Qovun", "Çay, Ozon notları", "Sidr, Mamır, Müşk"] },
+            { id: 56, name: "Terre d'Hermès", brand: "Hermès", cat: "kisi", shape: "arch_tall", liquid: "#C87D32", cap: "black", notes: ["Portağal, Qreypfrut", "Çaxmaqdaşı, İstiot", "Vetiver, Sidr, Benzoin"] },
+            { id: 57, name: "Caldion", brand: "Caldion", cat: "qadin", shape: "arch_tall", liquid: "#F2D7D5", cap: "silver", notes: ["Meyvəli notlar", "Yasəmən, Bənövşə", "Vanil, Müşk"] },
+            { id: 58, name: "Versace Eros", brand: "Versace", cat: "kisi", shape: "square_classic", liquid: "#1687A7", cap: "gold", notes: ["Nanə, Yaşıl alma, Limon", "Tonka paxlası, Ətirşah", "Madaqaskar vanili, Sidr"] },
+            { id: 59, name: "Versace Versense", brand: "Versace", cat: "qadin", shape: "square_classic", liquid: "#A3C9A8", cap: "silver", notes: ["Berqamot, Yaşıl mandarin", "Zanbaq, Yasəmən", "Səndəl ağacı, Zeytun ağacı"] },
+            { id: 60, name: "Versace Man Eau Fraîche", brand: "Versace", cat: "kisi", shape: "square_classic", liquid: "#85C1E9", cap: "silver", notes: ["Ağ limon, Karambola", "Sidr yarpağı, Adaçayı", "Çinar ağacı, Ənbər"] },
+            { id: 61, name: "Versace Bright Crystal", brand: "Versace", cat: "qadin", shape: "crystal_decanter", liquid: "#F5B7C7", cap: "silver", notes: ["Nar, Yuzu", "Pion, Maqnoliya, Lotos", "Ənbər, Qırmızı ağac"] },
+            { id: 62, name: "Montale Intense Cafe", brand: "Montale", cat: "uniseks", shape: "arch_tall", liquid: "#4A2511", cap: "gold", notes: ["Çiçək notları", "Qovrulmuş qəhvə, Qızılgül", "Vanil, Ağ müşk, Ənbər"] },
+            { id: 63, name: "Shaik Opulent No 77", brand: "Shaik", cat: "kisi", shape: "royal_amphora", liquid: "#1C3F60", cap: "gold", notes: ["Berqamot, Lavanda, Limon", "Alma, Darçın, Mixək", "Vanil, Paçuli, Sidr"] },
+            { id: 64, name: "Tiziana Terenzi Gumin", brand: "Tiziana Terenzi", cat: "uniseks", shape: "square_classic", liquid: "#D4AF37", cap: "gold", notes: ["Ananas, Portağal, Berqamot", "Yasəmən, Qızılgül, Ozon", "Ud, Səndəl, Ağ müşk"] },
+            { id: 65, name: "Tiziana Terenzi Kirke", brand: "Tiziana Terenzi", cat: "uniseks", shape: "square_classic", liquid: "#E5C158", cap: "gold", notes: ["Marakuya, Şaftalı, Armud", "İnciçiçəyi", "Müşk, Səndəl, Vanil"] },
+            { id: 66, name: "Ralph Lauren Polo Blue", brand: "Ralph Lauren", cat: "kisi", shape: "arch_tall", liquid: "#1A4B84", cap: "silver", notes: ["Xiyar, Qovun, Mandarin", "Reyhan, Adaçayı", "Zamşa, Ağac notları"] },
+            { id: 67, name: "Zəm-Zəm (Zamzam Royal)", brand: "Maison Orient", cat: "serq", shape: "royal_amphora", liquid: "#C5A059", cap: "gold", notes: ["Zəfəran, Qızılgül", "Ağ ud, Səndəl", "Kəhrəba, Saf müşk"] },
+            { id: 68, name: "Lancôme La Vie Est Belle", brand: "Lancôme", cat: "qadin", shape: "crystal_decanter", liquid: "#F0B8A8", cap: "silver", notes: ["Qara qarağat, Armud", "İris, Yasəmən", "Praline, Vanil, Paçuli"] },
+            { id: 69, name: "Mango Temptation", brand: "Victoria's Secret", cat: "qadin", shape: "arch_tall", liquid: "#F39C12", cap: "gold", notes: ["Manqo nektarı", "Hibiskus çiçəyi", "Şirin vanil, Müşk"] },
+            { id: 70, name: "Avon Today", brand: "Avon", cat: "qadin", shape: "square_classic", liquid: "#E8C568", cap: "gold", notes: ["Kaktus çiçəyi, Frezia", "Tuberoza, Hibiskus", "Müşk, Sidr, Qızılgül suyu"] },
+            { id: 71, name: "Yasəmən (Jasmine Elixir)", brand: "Maison Botanique", cat: "qadin", shape: "round", liquid: "#F7F3E8", cap: "gold", notes: ["Səhər şehi, Yaşıl yarpaq", "Saf Ağ Yasəmən", "Zərif müşk, Səndəl"] },
+            { id: 72, name: "Jasmin Noir", brand: "Bvlgari", cat: "qadin", shape: "square_classic", liquid: "#1A1718", cap: "gold", notes: ["Qardeniya, Yaşıl şirə", "Sambak yasəməni, Badam", "Tonka paxlası, Qiymətli ağaclar"] },
+            { id: 73, name: "Nərgiz (Narcisse Royal)", brand: "Maison Botanique", cat: "qadin", shape: "royal_amphora", liquid: "#F2DC79", cap: "gold", notes: ["Bahar mehi, Neroli", "Dağ Nərgizi çiçəyi", "Bal, Ağ ənbər"] },
+            { id: 74, name: "Miss Dior", brand: "Christian Dior", cat: "qadin", shape: "square_classic", liquid: "#F4B4C2", cap: "silver", notes: ["İris, Pion, İnciçiçəyi", "Qızılgül, Ərik", "Vanil, Tonka, Səndəl"] },
+            { id: 75, name: "Şəhrizad (Shéhérazade)", brand: "Maison Orient", cat: "serq", shape: "royal_amphora", liquid: "#8E2430", cap: "gold", notes: ["Nar, Zəfəran", "Gecə yasəməni, Əncir", "Kəhrəba, Ud, Vanil"] },
+            { id: 76, name: "D&G L'Impératrice", brand: "Dolce & Gabbana", cat: "qadin", shape: "arch_tall", liquid: "#F2A2B0", cap: "black", notes: ["Kivi, Rəvənd, Çəhrayı istiot", "Qarpız, Yasəmən", "Limon ağacı, Müşk"] },
+            { id: 77, name: "D&G Light Blue", brand: "Dolce & Gabbana", cat: "qadin", shape: "arch_tall", liquid: "#AED6F1", cap: "silver", notes: ["Siciliya limonu, Yaşıl alma", "Bambuk, Ağ qızılgül", "Sidr ağacı, Ənbər"] },
+            { id: 78, name: "Amor Amor Exotic", brand: "Cacharel", cat: "qadin", shape: "round", liquid: "#D94E67", cap: "gold", notes: ["Egzotik meyvələr, Qreypfrut", "Qızılgül, Yasəmən", "Səndəl, Ağ müşk"] },
+            { id: 79, name: "Burberry Her", brand: "Burberry", cat: "qadin", shape: "arch_tall", liquid: "#F2B8C6", cap: "gold", notes: ["Çiyələk, Moruq, Böyürtkən", "Yasəmən, Bənövşə", "Müşk, Vanil, Kəhrəba"] },
+            { id: 80, name: "Narciso Rodriguez Poudrée", brand: "Narciso Rodriguez", cat: "qadin", shape: "square_classic", liquid: "#E8C3B9", cap: "silver", notes: ["Bolqar qızılgülü, Yasəmən", "Pudralı müşk", "Sidr, Vetiver, Tonka"] },
+            { id: 81, name: "Narciso Rodriguez For Her", brand: "Narciso Rodriguez", cat: "qadin", shape: "arch_tall", liquid: "#F2B5C4", cap: "black", notes: ["Qızılgül, Şaftalı", "Müşk, Kəhrəba", "Səndəl ağacı, Paçuli"] },
+            { id: 82, name: "Cartier La Panthère", brand: "Cartier", cat: "qadin", shape: "crystal_decanter", liquid: "#E5B567", cap: "gold", notes: ["Qurudulmuş meyvələr, Rəvənd", "Qardeniya, Qızılgül", "Müşk, Palıd mamırı, Dəri"] },
+            { id: 83, name: "Carolina Herrera Good Girl", brand: "Carolina Herrera", cat: "qadin", shape: "stiletto", liquid: "#141E30", cap: "gold", notes: ["Badam, Qəhvə", "Tuberoza, Sambak yasəməni", "Tonka paxlası, Kakao, Vanil"] },
+            { id: 84, name: "YSL Libre", brand: "Yves Saint Laurent", cat: "qadin", shape: "arch_tall", liquid: "#D99B52", cap: "black", notes: ["Fransız lavandası, Mandarin", "Mərakeş portağal çiçəyi", "Madaqaskar vanili, Ənbər"] },
+            { id: 85, name: "Victoria's Secret Bombshell", brand: "Victoria's Secret", cat: "qadin", shape: "crystal_decanter", liquid: "#F48FB1", cap: "black", notes: ["Marakuya, Qreypfrut, Ananas", "Şanqri-la pionu, Vanil orxideyası", "Müşk, Ağac notları"] },
+            { id: 86, name: "Victoria's Secret Bergamot", brand: "Victoria's Secret", cat: "qadin", shape: "arch_tall", liquid: "#D4E157", cap: "gold", notes: ["Parlaq berqamot", "Ağ çiçəklər, Neroli", "Təmiz sidr, Müşk"] },
+            { id: 87, name: "VS Bombshell Intense", brand: "Victoria's Secret", cat: "qadin", shape: "crystal_decanter", liquid: "#9B1B30", cap: "black", notes: ["Şirin albalı", "Qırmızı pion", "Zəngin vanil"] },
+            { id: 88, name: "Anna Sui Lucky Wish", brand: "Anna Sui", cat: "qadin", shape: "royal_amphora", liquid: "#B3E5FC", cap: "gold", notes: ["Donmuş limon, Mandarin", "Frezia, Bambuk", "Səndəl ağacı, Müşk"] },
+            { id: 89, name: "Paco Rabanne Lady Million", brand: "Paco Rabanne", cat: "qadin", shape: "crystal_decanter", liquid: "#D4AF37", cap: "gold", notes: ["Moruq, Neroli", "Yasəmən, Portağal çiçəyi", "Ağ bal, Paçuli, Kəhrəba"] },
+            { id: 90, name: "Paco Rabanne Invictus", brand: "Paco Rabanne", cat: "kisi", shape: "royal_amphora", liquid: "#7F9EB2", cap: "silver", notes: ["Dəniz notları, Qreypfrut", "Dəfnə yarpağı, Yasəmən", "Boz ənbər, Palıd mamırı"] },
+            { id: 91, name: "Victoria's Secret So Sexy", brand: "Victoria's Secret", cat: "qadin", shape: "arch_tall", liquid: "#E91E63", cap: "black", notes: ["Berqamot, Alma", "Qırmızı meyvələr", "Şantilly kremi, Müşk"] },
+            { id: 92, name: "Kenzo L'Eau Electric", brand: "Kenzo", cat: "kisi", shape: "arch_tall", liquid: "#29B6F6", cap: "silver", notes: ["Laym, Qreypfrut", "Kardamon, Lavanda", "Tonka paxlası, Sidr"] },
+            { id: 93, name: "Oriflame Giordani Gold", brand: "Oriflame", cat: "qadin", shape: "royal_amphora", liquid: "#D4AF37", cap: "gold", notes: ["Mandarin, Portağal çiçəyi", "Ağ zanbaq, Yasəmən", "Paçuli, Ağ müşk, Mamır"] },
+            { id: 94, name: "Montblanc Explorer", brand: "Montblanc", cat: "kisi", shape: "arch_tall", liquid: "#2C3539", cap: "silver", notes: ["Berqamot, Çəhrayı istiot", "Haiti vetiveri, Dəri", "Ambroksan, Paçuli, Kakao"] },
+            { id: 95, name: "Prada Luna Rossa Carbon", brand: "Prada", cat: "kisi", shape: "arch_tall", liquid: "#222629", cap: "black", notes: ["Berqamot, İstiot", "Lavanda, Metalik notlar", "Ambroksan, Paçuli"] },
+            { id: 96, name: "Shiseido Zen", brand: "Shiseido", cat: "qadin", shape: "square_classic", liquid: "#E5C158", cap: "gold", notes: ["Qreypfrut, Ananas, Berqamot", "Frezia, Qızılgül, Bənövşə", "Paçuli, Sidr, Müşk"] },
+            { id: 97, name: "Marc-Antoine Barrois Ganymede", brand: "Marc-Antoine Barrois", cat: "uniseks", shape: "square_classic", liquid: "#D5C4A1", cap: "gold", notes: ["İtalyan mandarini, Zəfəran", "Bənövşə, Osmanthus", "Mineral zamşa, Akigalawood"] },
+            { id: 98, name: "Armani Code Cashmere", brand: "Giorgio Armani", cat: "qadin", shape: "arch_tall", liquid: "#4A1C40", cap: "black", notes: ["Portağal çiçəyi, Yasəmən", "Badam südü, İris", "Zamşa, Buxur, Dəri"] },
+            { id: 99, name: "Tom Ford Black Orchid", brand: "Tom Ford", cat: "uniseks", shape: "private_blend", liquid: "#141213", cap: "gold", notes: ["Qara trüfel, İlanq-ilanq", "Qara orxideya, Ədviyyatlar", "Tünd şokolad, Buxur, Paçuli"] },
+            { id: 100, name: "Shiseido Ginza", brand: "Shiseido", cat: "qadin", shape: "arch_tall", liquid: "#F4A4B8", cap: "black", notes: ["Nar, Çəhrayı istiot", "Orxideya, Maqnoliya", "Hinoki sərv ağacı, Səndəl"] },
+            { id: 101, name: "Givenchy L'Interdit", brand: "Givenchy", cat: "qadin", shape: "square_classic", liquid: "#E6B098", cap: "black", notes: ["Armud, Berqamot", "Tuberoza, Portağal çiçəyi", "Paçuli, Vetiver, Vanil"] },
+            { id: 102, name: "Hugo Boss Bottled", brand: "Hugo Boss", cat: "kisi", shape: "arch_tall", liquid: "#D8C39E", cap: "silver", notes: ["Alma, Gavalı, Berqamot", "Darçın, Mixək, Maun", "Səndəl, Vanil, Sidr"] },
+            { id: 103, name: "Versace Vanitas", brand: "Versace", cat: "qadin", shape: "arch_tall", liquid: "#F2D685", cap: "gold", notes: ["Laym", "Tiare çiçəyi, Frezia", "Tonka paxlası, Virciniya sidri"] },
+            { id: 104, name: "Parfums de Marly Delina", brand: "Parfums de Marly", cat: "qadin", shape: "royal_amphora", liquid: "#F4B8C8", cap: "silver", notes: ["Liçi, Rəvənd, Berqamot", "Türk qızılgülü, Pion", "Kaşmeran, Müşk, Buxur"] },
+            { id: 105, name: "Elie Saab Le Parfum", brand: "Elie Saab", cat: "qadin", shape: "crystal_decanter", liquid: "#E8B968", cap: "gold", notes: ["Afrika portağal çiçəyi", "Yasəmən", "Ağ bal, Sidr, Qızılgül"] },
+            { id: 106, name: "Fatimə (Fatima Prestige)", brand: "Maison Orient", cat: "serq", shape: "royal_amphora", liquid: "#D99B52", cap: "gold", notes: ["Qızılgül ləçəkləri, Liçi", "Ənbər, Müşk", "Səndəl ağacı, Vanil"] },
+            { id: 107, name: "My Burberry", brand: "Burberry", cat: "qadin", shape: "square_classic", liquid: "#D9B382", cap: "gold", notes: ["Şirin noxud, Berqamot", "Ətirşah, Qızılı heyva", "Dəməşq qızılgülü, Paçuli"] },
+            { id: 108, name: "Tom Ford Vanille Fatale", brand: "Tom Ford", cat: "uniseks", shape: "private_blend", liquid: "#2E1A12", cap: "gold", notes: ["Zəfəran, Keşniş, Mirra", "Qovrulmuş arpa, Qəhvə", "Madaqaskar vanili, Zamşa"] },
+            { id: 109, name: "Afnan Tribute Blue", brand: "Afnan", cat: "kisi", shape: "private_blend", liquid: "#1B3B6F", cap: "silver", notes: ["Berqamot, Muskat", "Ənbər, Ağac notları", "Müşk, Vetiver"] },
+            { id: 110, name: "My Burberry Black", brand: "Burberry", cat: "qadin", shape: "square_classic", liquid: "#9E472A", cap: "black", notes: ["Yasəmən çiçəyi", "Şaftalı nektarı, Qızılgül", "Ənbər, Paçuli"] },
+            { id: 111, name: "Tom Ford Tobacco Vanille", brand: "Tom Ford", cat: "uniseks", shape: "private_blend", liquid: "#3B1E10", cap: "gold", notes: ["Tütün yarpağı, Ədviyyatlar", "Vanil, Kakao, Tonka paxlası", "Qurudulmuş meyvələr, Ağac"] },
+            { id: 112, name: "Tom Ford Lost Cherry", brand: "Tom Ford", cat: "uniseks", shape: "private_blend", liquid: "#7A121C", cap: "gold", notes: ["Qara albalı, Acı badam", "Türk qızılgülü, Gavalı", "Tonka paxlası, Peru balzamı"] },
+            { id: 113, name: "Armani Stronger With You", brand: "Giorgio Armani", cat: "kisi", shape: "round", liquid: "#C67D43", cap: "black", notes: ["Hil, Çəhrayı istiot", "Adaçayı, Qovun", "Qovrulmuş şabalıd, Vanil"] },
+            { id: 114, name: "Salvatore Ferragamo Amo", brand: "Salvatore Ferragamo", cat: "qadin", shape: "royal_amphora", liquid: "#F2B6C1", cap: "silver", notes: ["İtalyan acı içkisi, Qara qarağat", "Yasəmən, Mate çayı", "Taiti vanili, Səndəl"] },
+            { id: 115, name: "Antonio Banderas Golden Secret", brand: "Antonio Banderas", cat: "kisi", shape: "square_classic", liquid: "#1E1C1A", cap: "gold", notes: ["Yaşıl alma, Nanə", "Muskat, Qara istiot", "Dəri, Kəhrəba, Sidr"] },
+            { id: 116, name: "Roja Parfums Isola Blu", brand: "Roja Parfums", cat: "kisi", shape: "crystal_decanter", liquid: "#2980B9", cap: "gold", notes: ["Laym, Berqamot, Limon", "Alma, Qara qarağat, Çəmən", "Sidr, Dəri, Ənbər"] },
+            { id: 117, name: "Roja Parfums Oligarch", brand: "Roja Parfums", cat: "kisi", shape: "crystal_decanter", liquid: "#B8860B", cap: "gold", notes: ["Limon, Berqamot, Kəklikotu", "Alma, Qara qarağat, Yasəmən", "Ağcaqayın, Dəri, Palıd mamırı"] },
+            { id: 118, name: "Kilian Good Girl Gone Bad", brand: "By Kilian", cat: "qadin", shape: "square_classic", liquid: "#F5E6CC", cap: "gold", notes: ["Osmanthus, Yasəmən, May qızılgülü", "Hind tuberozası, Nərgiz", "Ənbər, Ağ sidr"] },
+            { id: 119, name: "Bvlgari Le Gemme Tygar", brand: "Bvlgari", cat: "kisi", shape: "royal_amphora", liquid: "#8C5828", cap: "gold", notes: ["Parlaq Qreypfrut", "Zəncəfil, Ambrette", "Ambroksan, Müşk, Vetiver"] },
+            { id: 120, name: "Gucci Guilty Pour Femme", brand: "Gucci", cat: "qadin", shape: "arch_tall", liquid: "#D4AF37", cap: "gold", notes: ["Mandora, Çəhrayı istiot", "Lilak, Bənövşə, Qızılgül", "Paçuli, Ənbər"] },
+            { id: 121, name: "Givenchy Gentleman", brand: "Givenchy", cat: "kisi", shape: "square_classic", liquid: "#1C1A1D", cap: "black", notes: ["Qara istiot, Lavanda", "İris kökü, Darçın", "Qara vanil, Paçuli, Tolu balzamı"] },
+            { id: 122, name: "Montblanc Legend", brand: "Montblanc", cat: "kisi", shape: "round", liquid: "#1A1A1A", cap: "silver", notes: ["Lavanda, Ananas, Berqamot", "Qırmızı alma, Qurudulmuş meyvələr", "Səndəl ağacı, Tonka paxlası"] },
+            { id: 123, name: "Burberry Goddess", brand: "Burberry", cat: "qadin", shape: "square_classic", liquid: "#E5C17B", cap: "gold", notes: ["Vanil dəmləməsi, Lavanda", "Vanil kürüsü", "Vanil absolütü, Kakao"] },
+            { id: 124, name: "Blue Rush", brand: "Maison Niche", cat: "kisi", shape: "arch_tall", liquid: "#1E5F8A", cap: "silver", notes: ["Dəniz dalğası, Sitrus", "Lavanda, Adaçayı", "Kəhrəba, Sidr ağacı"] },
+            { id: 125, name: "Mancera Red Tobacco", brand: "Mancera", cat: "uniseks", shape: "arch_tall", liquid: "#8A1C1C", cap: "gold", notes: ["Darçın, Ud, Zəfəran, Yaşıl alma", "Paçuli, Yasəmən", "Kuba tütünü, Madaqaskar vanili, Ənbər"] },
+            { id: 126, name: "Mancera Roses Vanille", brand: "Mancera", cat: "qadin", shape: "arch_tall", liquid: "#E5989B", cap: "gold", notes: ["İtalyan limonu", "Türk qızılgülü, Şəkər", "Vanil, Ağ müşk, Sidr"] },
+            { id: 127, name: "Vertus Sole Patchouli", brand: "Vertus", cat: "uniseks", shape: "arch_tall", liquid: "#4E3620", cap: "gold", notes: ["Yaşıl notlar, İris kökü", "Paçuli, Mimoza", "Zefir, Müşk, Civet"] },
+            { id: 128, name: "Kilian Angels' Share", brand: "By Kilian", cat: "uniseks", shape: "crystal_decanter", liquid: "#B5651D", cap: "gold", notes: ["Fransız konyakı", "Darçın, Tonka paxlası, Palıd", "Praline, Vanil, Səndəl"] },
+            { id: 129, name: "Xerjoff Gran Ballo", brand: "Xerjoff", cat: "qadin", shape: "royal_amphora", liquid: "#F2C6B6", cap: "gold", notes: ["Yabanı giləmeyvələr, Mandarin", "Qardeniya, Yasəmən, Hanımeli", "Karamel, Vanil, Ənbər"] },
+            { id: 130, name: "Rosendo Mateu Nº 5", brand: "Rosendo Mateu", cat: "uniseks", shape: "round", liquid: "#D99B38", cap: "gold", notes: ["Ədviyyatlar, Çiçək notları", "İnciçiçəyi, Mixək", "Kəhrəba, Madaqaskar vanili, Müşk"] },
+            { id: 131, name: "Bois Impérial", brand: "Essential Parfums", cat: "uniseks", shape: "arch_tall", liquid: "#C2B8A3", cap: "black", notes: ["Tay reyhanı, Timut istiotu", "Haiti vetiveri, Akigalawood", "Ambrofix, Paçuli"] },
+            { id: 132, name: "Bond No. 9 Lafayette Street", brand: "Bond No. 9", cat: "uniseks", shape: "royal_amphora", liquid: "#2B4C7E", cap: "gold", notes: ["Berqamot, Keşniş, Çiçəklər", "Alma, Ambroksan, Vanil", "Tonka paxlası, Boz ənbər, Ağac"] },
+            { id: 133, name: "Armani Stronger With You Intensely", brand: "Giorgio Armani", cat: "kisi", shape: "round", liquid: "#9E3E14", cap: "black", notes: ["Çəhrayı istiot, Ardıc", "İris, Darçın, Lavanda", "Karamel (Toffee), Vanil, Tonka"] },
+            { id: 134, name: "Burberry Hero", brand: "Burberry", cat: "kisi", shape: "square_classic", liquid: "#B06D32", cap: "black", notes: ["Berqamot", "Ardıc, Qara istiot", "Atlas, Virciniya və Himalay sidri"] },
+            { id: 135, name: "Kajal Almaz", brand: "Kajal", cat: "uniseks", shape: "crystal_decanter", liquid: "#64B5F6", cap: "silver", notes: ["Qara qarağat, Berqamot", "Moruq, Heliotrop, Türk qızılgülü", "Qəhvəyi şəkər, Madaqaskar vanili, Müşk"] },
+            { id: 136, name: "Kayali Vanilla 28", brand: "Kayali", cat: "qadin", shape: "square_classic", liquid: "#6D3B24", cap: "silver", notes: ["Vanil orxideyası, Yasəmən", "Qəhvəyi şəkər, Tonka paxlası", "Ənbər, Müşk, Paçuli"] },
+            { id: 137, name: "Lattafa Asad", brand: "Lattafa", cat: "kisi", shape: "arch_tall", liquid: "#1C1917", cap: "gold", notes: ["Qara istiot, Tütün, Ananas", "Paçuli, Qəhvə, İris", "Vanil, Ənbər, Quru ağac"] },
+            { id: 138, name: "Lattafa Khamrah", brand: "Lattafa", cat: "uniseks", shape: "crystal_decanter", liquid: "#A8561A", cap: "gold", notes: ["Darçın, Muskat, Berqamot", "Xurma, Praline, Tuberoza", "Vanil, Tonka, Mirra, Benzoin"] },
+            { id: 139, name: "Givenchy Irresistible", brand: "Givenchy", cat: "qadin", shape: "square_classic", liquid: "#F2A6B8", cap: "silver", notes: ["Armud, Ambrette", "Qızılgül, İris", "Müşk, Virciniya sidri"] },
+            { id: 140, name: "Marc-Antoine Barrois Tilia", brand: "Marc-Antoine Barrois", cat: "uniseks", shape: "square_classic", liquid: "#E8D068", cap: "gold", notes: ["Cökə çiçəyi, Yasəmən", "Heliotrop, Portağal çiçəyi", "Vetiver, Ambrofix"] },
+            { id: 141, name: "Lancôme Idôle", brand: "Lancôme", cat: "qadin", shape: "arch_tall", liquid: "#F4C2C2", cap: "gold", notes: ["Armud, Berqamot", "Türk və May qızılgülü, Yasəmən", "Ağ müşk, Vanil"] },
+            { id: 142, name: "Armani Stronger With You Absolutely", brand: "Giorgio Armani", cat: "kisi", shape: "round", liquid: "#6E260E", cap: "black", notes: ["Rom, Elemi, Berqamot", "Lavanda, Davana", "Şabalıd, Madaqaskar vanili, Sidr"] },
+            { id: 143, name: "Lattafa Teriaq Intense", brand: "Lattafa", cat: "uniseks", shape: "royal_amphora", liquid: "#591C21", cap: "gold", notes: ["Zəfəran, Berqamot", "Gavalı likörü, Darçın", "Ənbər, Tonka paxlası, Benzoin"] },
+            { id: 144, name: "Jagler", brand: "Jagler", cat: "kisi", shape: "arch_tall", liquid: "#2C3E50", cap: "black", notes: ["Limon, Berqamot, Lavanda", "Yasəmən, Portağal çiçəyi", "Müşk, Vanil, Sidr"] },
+            { id: 145, name: "Xerjoff XJ 1861 Naxos", brand: "Xerjoff", cat: "uniseks", shape: "royal_amphora", liquid: "#D9A438", cap: "gold", notes: ["Lavanda, Berqamot, Limon", "Bal, Darçın, Kaşmeran", "Tütün yarpağı, Tonka paxlası, Vanil"] },
+            { id: 146, name: "Bvlgari Le Gemme Empyr", brand: "Bvlgari", cat: "kisi", shape: "royal_amphora", liquid: "#5E3A24", cap: "gold", notes: ["Təzə Zəncəfil", "Səndəl ağacı", "Labdanum qətranı"] }
+        ];
+
+        function detectSeason(item) {
+            const text = `${item.name} ${item.notes.join(' ')}`.toLowerCase();
+            if (text.includes('ud') || text.includes('tütün') || text.includes('darçın') || text.includes('qəhvə') || text.includes('xurma') || text.includes('konyak') || text.includes('şabalıd') || text.includes('trüfel')) {
+                return 'winter';
+            }
+            if (text.includes('dəri') || text.includes('paçuli') || text.includes('sidr') || text.includes('səndəl') || text.includes('vetiver') || text.includes('ənbər') || text.includes('albalı') || text.includes('gavalı')) {
+                return 'autumn';
+            }
+            if (text.includes('dəniz') || text.includes('limon') || text.includes('laym') || text.includes('qreypfrut') || text.includes('nanə') || text.includes('berqamot') || text.includes('manqo') || text.includes('qarpız') || text.includes('kivi')) {
+                return 'summer';
+            }
+            return 'spring';
+        }
+
+        const catalogWithSeason = rawCatalog.map(p => ({ ...p, season: detectSeason(p) }));
+
+        const seasonMeta = {
+            winter: {
+                title: "Qış / Dekabr",
+                desc: "Dekabr və soyuq qış günləri üçün isti tütün, ud, darçın, kəhrəba və dərin şleyfli ətirlər."
+            },
+            autumn: {
+                title: "Payız",
+                desc: "Sərin payız axşamlarına uyğun ağac, dəri, paçuli, ədviyyat və şirin-meyvəli ətirlər."
+            },
+            summer: {
+                title: "Yay",
+                desc: "İsti günlər üçün təravətli sitrus, dəniz mehi, nanə və yüngül şleyfli ətirlər."
+            },
+            spring: {
+                title: "Bahar",
+                desc: "Zərif çiçək, yasəmən, pion, ağ müşk və yüngül şirin notlarla bahar ətirləri."
+            }
+        };
+
+        const catLabels = {
+            qadin: "Qadın Ətri",
+            kisi: "Kişi Ətri",
+            uniseks: "Uniseks",
+            serq: "Şərq"
+        };
+
+        function shortLabel(brand) {
+            const firstWord = brand.split(' ')[0];
+            return firstWord.length > 10 ? firstWord.slice(0, 9) + '.' : firstWord;
+        }
+
+        function renderLogoHTML() {
+            if (SITE_CONFIG.logoUrl && SITE_CONFIG.logoUrl.trim() !== '') {
+                return `<img src="${SITE_CONFIG.logoUrl}" alt="MAISON DE L'OMBRE Logo" class="w-full h-full object-contain">`;
+            }
+            return `
+                <svg viewBox="0 0 120 120" class="w-full h-full">
+                    <path d="M22 44 C38 30, 62 32, 86 24" fill="none" stroke="#C5A059" stroke-width="1.5"/>
+                    <circle cx="34" cy="34" r="4" fill="#E8B4BC"/>
+                    <circle cx="58" cy="29" r="4.5" fill="#F4EFE6"/>
+                    <circle cx="80" cy="25" r="4" fill="#E8B4BC"/>
+                    <rect x="44" y="48" width="32" height="44" rx="4" fill="#120C0D" stroke="#C5A059" stroke-width="1.6"/>
+                    <circle cx="60" cy="70" r="9" fill="none" stroke="#E6C875" stroke-width="1.4"/>
+                    <text x="60" y="108" text-anchor="middle" fill="#C5A059" font-family="Cinzel, serif" font-size="8.5" letter-spacing="2">M·O • 2026</text>
+                </svg>
+            `;
+        }
+
+        function generateFlaconSVG(perfume) {
+            const uid = `flacon_${perfume.id}`;
+            const liq = perfume.liquid;
+            const labelText = shortLabel(perfume.brand);
+
+            let capStops = `<stop offset="0%" stop-color="#F5DF9E"/><stop offset="50%" stop-color="#C5A059"/><stop offset="100%" stop-color="#705420"/>`;
+            if (perfume.cap === 'silver') {
+                capStops = `<stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#B8C2CC"/><stop offset="100%" stop-color="#5C6670"/>`;
+            } else if (perfume.cap === 'black') {
+                capStops = `<stop offset="0%" stop-color="#4A4A4A"/><stop offset="50%" stop-color="#1A1A1A"/><stop offset="100%" stop-color="#050505"/>`;
+            } else if (perfume.cap === 'wood') {
+                capStops = `<stop offset="0%" stop-color="#8B5A2B"/><stop offset="50%" stop-color="#5C3A21"/><stop offset="100%" stop-color="#2E1B0F"/>`;
+            }
+
+            const commonDefs = `
+                <defs>
+                    <linearGradient id="cap_${uid}" x1="0%" y1="0%" x2="100%" y2="100%">${capStops}</linearGradient>
+                    <linearGradient id="liq_${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="${liq}" stop-opacity="0.92"/>
+                        <stop offset="55%" stop-color="${liq}" stop-opacity="0.75"/>
+                        <stop offset="100%" stop-color="#0A0808" stop-opacity="0.95"/>
+                    </linearGradient>
+                </defs>
+            `;
+
+            if (perfume.shape === 'round') {
+                return `<svg viewBox="0 0 160 210" class="w-full h-full drop-shadow-[0_12px_16px_rgba(0,0,0,0.85)]">${commonDefs}<rect x="64" y="18" width="32" height="22" rx="3" fill="url(#cap_${uid})" stroke="#C5A059" stroke-width="0.6"/><rect x="70" y="40" width="20" height="10" fill="#1E1B18" stroke="#C5A059" stroke-width="0.8"/><circle cx="80" cy="122" r="64" fill="#151210" stroke="#C5A059" stroke-width="2"/><circle cx="80" cy="122" r="57" fill="url(#liq_${uid})"/><rect x="50" y="102" width="60" height="40" rx="2" fill="#0B0908" fill-opacity="0.88" stroke="#C5A059" stroke-width="0.9"/><text x="80" y="118" text-anchor="middle" fill="#C5A059" font-family="Cinzel, serif" font-size="6.5" letter-spacing="1.2">10 AZN</text><text x="80" y="131" text-anchor="middle" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-style="italic" font-size="8.5">${labelText}</text></svg>`;
+            }
+            if (perfume.shape === 'stiletto') {
+                return `<svg viewBox="0 0 160 210" class="w-full h-full drop-shadow-[0_12px_16px_rgba(0,0,0,0.85)]">${commonDefs}<path d="M114 25 L124 25 L120 175 L114 175 Z" fill="url(#cap_${uid})"/><path d="M122 35 C105 85, 78 145, 24 170 C18 173, 22 182, 36 182 C75 182, 95 140, 116 95 L122 35 Z" fill="url(#liq_${uid})" stroke="#C5A059" stroke-width="1.4"/><text x="65" y="198" text-anchor="middle" fill="#C5A059" font-family="Cinzel, serif" font-size="7" letter-spacing="1.5">MAISON</text></svg>`;
+            }
+            if (perfume.shape === 'crystal_decanter') {
+                return `<svg viewBox="0 0 160 210" class="w-full h-full drop-shadow-[0_12px_16px_rgba(0,0,0,0.85)]">${commonDefs}<polygon points="62,18 98,18 104,42 56,42" fill="url(#cap_${uid})"/><rect x="68" y="42" width="24" height="12" fill="#181412" stroke="#C5A059" stroke-width="0.9"/><polygon points="44,54 116,54 126,72 126,184 34,184 34,72" fill="url(#liq_${uid})" stroke="#C5A059" stroke-width="1.5"/><rect x="52" y="82" width="56" height="68" fill="#0B0908" fill-opacity="0.9" stroke="#C5A059" stroke-width="1"/><text x="80" y="102" text-anchor="middle" fill="#C5A059" font-family="Cinzel, serif" font-size="6.5" letter-spacing="1.5">EXTRAIT</text><text x="80" y="124" text-anchor="middle" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-style="italic" font-size="8.5">${labelText}</text><text x="80" y="139" text-anchor="middle" fill="#9A8768" font-family="Plus Jakarta Sans, sans-serif" font-size="6">5–100 ML</text></svg>`;
+            }
+            if (perfume.shape === 'private_blend') {
+                return `<svg viewBox="0 0 160 210" class="w-full h-full drop-shadow-[0_12px_16px_rgba(0,0,0,0.85)]">${commonDefs}<rect x="54" y="16" width="52" height="32" rx="2" fill="url(#cap_${uid})"/><rect x="66" y="48" width="28" height="12" fill="#14110F" stroke="#C5A059" stroke-width="0.9"/><path d="M52 60 L108 60 L118 76 L118 186 L42 186 L42 76 Z" fill="url(#liq_${uid})" stroke="#C5A059" stroke-width="1.4"/><rect x="56" y="84" width="48" height="74" fill="#0A0908" stroke="#C5A059" stroke-width="1.1"/><text x="80" y="106" text-anchor="middle" fill="#C5A059" font-family="Cinzel, serif" font-size="6" letter-spacing="1.4">PRIVATE</text><text x="80" y="132" text-anchor="middle" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-style="italic" font-size="8.5">${labelText}</text></svg>`;
+            }
+            if (perfume.shape === 'royal_amphora') {
+                return `<svg viewBox="0 0 160 210" class="w-full h-full drop-shadow-[0_12px_16px_rgba(0,0,0,0.85)]">${commonDefs}<circle cx="80" cy="26" r="13" fill="url(#cap_${uid})"/><rect x="68" y="38" width="24" height="14" fill="#181412" stroke="#C5A059" stroke-width="0.9"/><path d="M68 52 C42 66, 36 105, 42 158 C44 176, 54 186, 80 186 C106 186, 116 176, 118 158 C124 105, 118 66, 92 52 Z" fill="url(#liq_${uid})" stroke="#C5A059" stroke-width="1.5"/><ellipse cx="80" cy="118" rx="26" ry="34" fill="#0B0908" fill-opacity="0.9" stroke="#C5A059" stroke-width="1"/><text x="80" y="108" text-anchor="middle" fill="#C5A059" font-family="Cinzel, serif" font-size="6" letter-spacing="1.2">ROYALE</text><text x="80" y="125" text-anchor="middle" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-style="italic" font-size="8.5">${labelText}</text></svg>`;
+            }
+            const isTall = perfume.shape === 'arch_tall';
+            const bx = isTall ? 48 : 40;
+            const bw = isTall ? 64 : 80;
+            return `<svg viewBox="0 0 160 210" class="w-full h-full drop-shadow-[0_12px_16px_rgba(0,0,0,0.85)]">${commonDefs}<rect x="64" y="18" width="32" height="24" rx="2" fill="url(#cap_${uid})"/><rect x="70" y="42" width="20" height="12" fill="#181412" stroke="#C5A059" stroke-width="0.8"/><rect x="${bx}" y="54" width="${bw}" height="132" rx="6" fill="url(#liq_${uid})" stroke="#C5A059" stroke-width="1.4"/><rect x="${bx + 10}" y="82" width="${bw - 20}" height="74" fill="#0B0908" fill-opacity="0.9" stroke="#C5A059" stroke-width="0.9"/><text x="80" y="105" text-anchor="middle" fill="#C5A059" font-family="Cinzel, serif" font-size="6" letter-spacing="1.3">MAISON</text><text x="80" y="128" text-anchor="middle" fill="#F4EFE6" font-family="Cormorant Garamond, serif" font-style="italic" font-size="8.5">${labelText}</text></svg>`;
+        }
+
+        const STORAGE_KEY = 'maison_ombre_bag_v2';
+        let bag = [];
+        let currentFilter = 'all';
+        let currentSeasonFilter = 'all';
+        let activeSeasonTab = 'winter';
+        let searchQuery = '';
+        let visibleCount = 24;
+        let showAllFlag = false;
+
+        function loadBag() {
+            try {
+                bag = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+            } catch (_) {
+                bag = [];
+            }
+            updateBagBadge();
+        }
+
+        function saveBag() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(bag));
+            } catch (_) {}
+            updateBagBadge();
+        }
+
+        function updateBagBadge() {
+            const totalQty = bag.reduce((acc, item) => acc + item.qty, 0);
+            document.getElementById('bag-count').textContent = totalQty;
+        }
+
+        function addToBag(id, volume = '30ml', qty = 1) {
+            const existing = bag.find(b => b.id === id && b.volume === volume);
+            if (existing) {
+                existing.qty += qty;
+            } else {
+                bag.push({ id, volume, qty });
+            }
+            saveBag();
+        }
+
+        function changeBagQty(index, delta) {
+            if (!bag[index]) return;
+            bag[index].qty += delta;
+            if (bag[index].qty <= 0) {
+                bag.splice(index, 1);
+            }
+            saveBag();
+            renderBagModal();
+        }
+
+        function clearBag() {
+            bag = [];
+            saveBag();
+            renderBagModal();
+        }
+
+        function calculateBagTotals() {
+            let itemsSubtotal = 0;
+            let totalGifts = 0;
+            const giftDetails = [];
+
+            bag.forEach(entry => {
+                const perfume = catalogWithSeason.find(p => p.id === entry.id);
+                const volObj = VOLUME_PRICES_FIRST_MONTH[entry.volume] || VOLUME_PRICES_FIRST_MONTH["30ml"];
+                if (!perfume) return;
+
+                itemsSubtotal += volObj.price * entry.qty;
+                const giftsForThis = Math.floor(entry.qty / 10);
+                if (giftsForThis > 0) {
+                    totalGifts += giftsForThis;
+                    giftDetails.push(`${giftsForThis}x ${perfume.name} (${volObj.label})`);
+                }
+            });
+
+            const delivery = parseFloat(document.getElementById('delivery-select')?.value || '0') || 0;
+            const grandTotal = itemsSubtotal + delivery;
+            const deposit10 = itemsSubtotal * 0.10;
+
+            return { itemsSubtotal, delivery, grandTotal, deposit10, totalGifts, giftDetails };
+        }
+
+        function renderSeasonShowcase() {
+            const meta = seasonMeta[activeSeasonTab];
+            document.getElementById('season-description').textContent = meta.desc;
+
+            const matches = catalogWithSeason.filter(p => p.season === activeSeasonTab).slice(0, 8);
+            const grid = document.getElementById('season-grid');
+
+            grid.innerHTML = matches.map(item => `
+                <div class="aristocrat-frame p-5 rounded-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between text-[10px] font-cinzel text-sakura uppercase mb-2">
+                            <span>#${String(item.id).padStart(3, '0')}</span>
+                            <span>${meta.title}</span>
+                        </div>
+                        <div onclick="openDetailModal(${item.id})" class="cursor-pointer h-36 bg-velvet/70 border border-gold/15 flex items-center justify-center p-2 mb-3">
+                            <div class="w-24 h-32">${generateFlaconSVG(item)}</div>
+                        </div>
+                        <h3 onclick="openDetailModal(${item.id})" class="cursor-pointer font-cinzel text-sm text-parchment hover:text-gold text-center line-clamp-1">${item.name}</h3>
+                        <p class="font-cormorant italic text-gold-light text-xs text-center">${item.brand}</p>
+                        <p class="text-[11px] text-bronze text-center mt-1.5 line-clamp-1">${item.notes.join(' • ')}</p>
+                    </div>
+                    <button onclick="addToBag(${item.id}, '30ml', 1); openBagModal();" class="mt-4 w-full btn-gold py-2 text-[10px] font-cinzel uppercase rounded-sm">
+                        + 30 ML Səbətə At (10 AZN)
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function renderCatalog() {
+            const grid = document.getElementById('catalog-grid');
+            const counter = document.getElementById('results-counter');
+            const loadMoreWrapper = document.getElementById('load-more-wrapper');
+
+            const filtered = catalogWithSeason.filter(item => {
+                const matchesCat = currentFilter === 'all' || item.cat === currentFilter;
+                const matchesSeason = currentSeasonFilter === 'all' || item.season === currentSeasonFilter;
+                const q = searchQuery.toLowerCase().trim();
+                const matchesSearch = !q ||
+                    item.name.toLowerCase().includes(q) ||
+                    item.brand.toLowerCase().includes(q) ||
+                    String(item.id).padStart(3, '0').includes(q) ||
+                    String(item.id) === q;
+                return matchesCat && matchesSeason && matchesSearch;
+            });
+
+            const limit = (showAllFlag || searchQuery.trim() !== '') ? filtered.length : Math.min(visibleCount, filtered.length);
+            const itemsToRender = filtered.slice(0, limit);
+
+            counter.textContent = `Göstərilir: ${itemsToRender.length} / ${filtered.length} ətir`;
+            loadMoreWrapper.classList.toggle('hidden', limit >= filtered.length);
+
+            if (itemsToRender.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-16 aristocrat-frame rounded-sm"><p class="font-cinzel text-lg text-parchment">Axtarışa uyğun ətir tapılmadı</p></div>`;
+                return;
+            }
+
+            grid.innerHTML = itemsToRender.map(item => {
+                const codeStr = `#${String(item.id).padStart(3, '0')}`;
+                const seasonName = seasonMeta[item.season]?.title || '';
+                return `
+                <div class="aristocrat-frame p-5 rounded-sm flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between text-[10px] mb-2.5">
+                            <span class="font-cinzel text-gold font-semibold tracking-widest">${codeStr}</span>
+                            <span class="px-2 py-0.5 bg-velvet border border-gold/25 text-sakura uppercase tracking-wider">${seasonName}</span>
+                        </div>
+
+                        <div onclick="openDetailModal(${item.id})" class="cursor-pointer h-40 bg-gradient-to-b from-velvet/90 to-obsidian border border-gold/15 group-hover:border-gold/40 transition-all flex items-center justify-center p-3 mb-3">
+                            <div class="w-28 h-36 transform group-hover:scale-105 transition-transform duration-500">
+                                ${generateFlaconSVG(item)}
+                            </div>
+                        </div>
+
+                        <div class="text-center">
+                            <h3 onclick="openDetailModal(${item.id})" class="cursor-pointer font-cinzel text-base text-parchment group-hover:text-gold transition-colors line-clamp-1">${item.name}</h3>
+                            <p class="font-cormorant italic text-gold-light text-sm">${item.brand}</p>
+                        </div>
+
+                        <p class="text-[11px] text-bronze text-center mt-2 line-clamp-1">${item.notes.join(' • ')}</p>
+
+                        <div class="mt-3">
+                            <select id="vol-${item.id}" class="w-full bg-velvet border border-gold/30 text-parchment px-2.5 py-1.5 text-[11px] font-cinzel rounded-sm focus:outline-none">
+                                <option value="5ml">5 ML — 2.50 AZN</option>
+                                <option value="10ml">10 ML — 5 AZN</option>
+                                <option value="30ml" selected>30 ML — 10 AZN</option>
+                                <option value="50ml">50 ML — 25 AZN</option>
+                                <option value="100ml">100 ML — 60 AZN</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 pt-3 border-t border-gold/20 flex items-center justify-between gap-2">
+                        <button onclick="openDetailModal(${item.id})" class="text-[10px] font-cinzel text-parchment/80 hover:text-gold uppercase tracking-wider">
+                            Notlar
+                        </button>
+                        <button onclick="const v = document.getElementById('vol-${item.id}').value; addToBag(${item.id}, v, 1); openBagModal();" class="border border-gold/70 text-gold hover:bg-gold hover:text-obsidian px-3 py-1.5 text-[10px] font-cinzel uppercase tracking-wider transition-all rounded-sm">
+                            + Səbətə At
+                        </button>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function loadMorePerfumes() {
+            visibleCount += 24;
+            renderCatalog();
+        }
+
+        function toggleShowAll() {
+            showAllFlag = !showAllFlag;
+            document.getElementById('toggle-all-btn').textContent = showAllFlag ? 'Siyahını yığcamlaşdır ↑' : 'Bütün 146 ətri birdən göstər ↓';
+            renderCatalog();
+        }
+
+        function openDetailModal(id) {
+            const item = catalogWithSeason.find(p => p.id === id);
+            if (!item) return;
+
+            document.getElementById('modal-code').textContent = `KATALOQ № ${String(item.id).padStart(3, '0')}`;
+            document.getElementById('modal-bottle-art').innerHTML = generateFlaconSVG(item);
+            document.getElementById('modal-season-badge').textContent = seasonMeta[item.season]?.title || '';
+            document.getElementById('modal-category').textContent = catLabels[item.cat] || '';
+            document.getElementById('modal-name').textContent = item.name;
+            document.getElementById('modal-brand').textContent = item.brand;
+            document.getElementById('modal-top').textContent = item.notes[0] || '';
+            document.getElementById('modal-heart').textContent = item.notes[1] || '';
+            document.getElementById('modal-base').textContent = item.notes[2] || '';
+            document.getElementById('modal-volume-select').value = '30ml';
+            updateModalPrice();
+
+            document.getElementById('modal-add-btn').onclick = () => {
+                const vol = document.getElementById('modal-volume-select').value;
+                addToBag(item.id, vol, 1);
+                closeDetailModal();
+                openBagModal();
+            };
+
+            const modal = document.getElementById('detail-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function updateModalPrice() {
+            const vol = document.getElementById('modal-volume-select').value;
+            const info = VOLUME_PRICES_FIRST_MONTH[vol] || VOLUME_PRICES_FIRST_MONTH["30ml"];
+            document.getElementById('modal-selected-price').textContent = `${info.price.toFixed(2).replace('.00', '')} AZN`;
+        }
+
+        function closeDetailModal() {
+            const modal = document.getElementById('detail-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function openBagModal() {
+            renderBagModal();
+            const modal = document.getElementById('bag-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeBagModal() {
+            const modal = document.getElementById('bag-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function renderBagModal() {
+            const list = document.getElementById('bag-items-list');
+            document.getElementById('bag-order-phone-text').textContent = SITE_CONFIG.orderPhoneDisplay;
+
+            if (bag.length === 0) {
+                list.innerHTML = `<p class="text-center font-cormorant text-lg text-bronze py-5">Səbət boşdur. Kataloqdan və ya fəsillərdən ətir seçin.</p>`;
+            } else {
+                list.innerHTML = bag.map((entry, idx) => {
+                    const perfume = catalogWithSeason.find(p => p.id === entry.id);
+                    const volObj = VOLUME_PRICES_FIRST_MONTH[entry.volume] || VOLUME_PRICES_FIRST_MONTH["30ml"];
+                    if (!perfume) return '';
+                    const lineTotal = (volObj.price * entry.qty).toFixed(2);
+                    const giftCount = Math.floor(entry.qty / 10);
+
+                    return `
+                    <div class="flex items-center justify-between bg-velvet border border-gold/25 px-3.5 py-2.5 rounded-sm gap-2">
+                        <div class="min-w-0">
+                            <p class="font-cinzel text-xs text-parchment truncate">#${String(perfume.id).padStart(3, '0')} ${perfume.name}</p>
+                            <p class="text-[11px] text-bronze">${volObj.label} • ${volObj.price} AZN ${giftCount > 0 ? `<span class="text-sakura">• +${giftCount} hədiyyə</span>` : ''}</p>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <button onclick="changeBagQty(${idx}, -1)" class="w-6 h-6 border border-gold/40 text-gold text-xs">-</button>
+                            <span class="font-cinzel text-xs text-parchment w-5 text-center">${entry.qty}</span>
+                            <button onclick="changeBagQty(${idx}, 1)" class="w-6 h-6 border border-gold/40 text-gold text-xs">+</button>
+                            <span class="font-cinzel text-xs text-gold ml-1 w-14 text-right">${lineTotal}₼</span>
+                        </div>
+                    </div>
+                    `;
+                }).join('');
+            }
+
+            renderBagSummary();
+        }
+
+        function renderBagSummary() {
+            const t = calculateBagTotals();
+            document.getElementById('summary-items-total').textContent = `${t.itemsSubtotal.toFixed(2)} AZN`;
+            document.getElementById('summary-delivery').textContent = `${t.delivery.toFixed(2)} AZN`;
+            document.getElementById('summary-gifts').textContent = t.totalGifts > 0 ? `${t.totalGifts} ədəd (${t.giftDetails.join(', ')})` : '0 ədəd hədiyyə';
+            document.getElementById('summary-grand-total').textContent = `${t.grandTotal.toFixed(2)} AZN`;
+            document.getElementById('summary-deposit').textContent = `${t.deposit10.toFixed(2)} AZN`;
+        }
+
+        function sendOrderToWhatsApp() {
+            if (bag.length === 0) {
+                alert("Əvvəlcə səbətə ən azı bir ətir əlavə edin.");
+                return;
+            }
+            const t = calculateBagTotals();
+            const delSelect = document.getElementById('delivery-select');
+            const delLabel = delSelect.options[delSelect.selectedIndex].text;
+
+            const lines = bag.map(entry => {
+                const p = catalogWithSeason.find(item => item.id === entry.id);
+                const v = VOLUME_PRICES_FIRST_MONTH[entry.volume] || VOLUME_PRICES_FIRST_MONTH["30ml"];
+                const g = Math.floor(entry.qty / 10);
+                return `• #${String(p.id).padStart(3, '0')} ${p.name} (${v.label}) x${entry.qty} = ${(v.price * entry.qty).toFixed(2)} AZN${g > 0 ? ` [+${g} hədiyyə]` : ''}`;
+            }).join('\n');
+
+            const message =
+`Salam, ${SITE_CONFIG.brandName} (${SITE_CONFIG.location}) üzrə sifariş:
+
+${lines}
+
+Ətirlər məbləği: ${t.itemsSubtotal.toFixed(2)} AZN
+Çatdırılma: ${delLabel}
+Hədiyyə (10+1): ${t.totalGifts} ədəd
+Yekun məbləğ: ${t.grandTotal.toFixed(2)} AZN
+Təsdiq üçün 10% ön ödəniş: ${t.deposit10.toFixed(2)} AZN`;
+
+            window.open(`https://wa.me/${SITE_CONFIG.orderWhatsApp}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function buildFeedbackText() {
+            const name = document.getElementById('fb-name').value.trim();
+            const type = document.getElementById('fb-type').value;
+            const contact = document.getElementById('fb-contact').value.trim();
+            const msg = document.getElementById('fb-message').value.trim();
+            return `Müraciət növü: ${type}\nAd: ${name}\nƏlaqə: ${contact}\nMesaj: ${msg}`;
+        }
+
+        function submitFeedback(e) {
+            e.preventDefault();
+            const text = buildFeedbackText();
+            if (!text.trim()) return;
+            window.open(`https://wa.me/${SITE_CONFIG.orderWhatsApp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function sendFeedbackByEmail() {
+            const type = document.getElementById('fb-type').value;
+            const body = buildFeedbackText();
+            window.location.href = `mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent(`MAISON DE L'OMBRE — ${type}`)}&body=${encodeURIComponent(body)}`;
+        }
+
+        document.querySelectorAll('.season-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.season-tab').forEach(t => {
+                    t.classList.remove('bg-gold', 'text-obsidian', 'font-semibold');
+                    t.classList.add('border', 'border-gold/35', 'text-parchment');
+                });
+                tab.classList.remove('border', 'border-gold/35', 'text-parchment');
+                tab.classList.add('bg-gold', 'text-obsidian', 'font-semibold');
+                activeSeasonTab = tab.dataset.season;
+                renderSeasonShowcase();
+            });
+        });
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-gold', 'text-obsidian', 'font-semibold');
+                    b.classList.add('border', 'border-gold/35', 'text-parchment');
+                });
+                btn.classList.remove('border', 'border-gold/35', 'text-parchment');
+                btn.classList.add('bg-gold', 'text-obsidian', 'font-semibold');
+                currentFilter = btn.dataset.filter;
+                visibleCount = 24;
+                renderCatalog();
+            });
+        });
+
+        document.getElementById('catalog-season-filter').addEventListener('change', (e) => {
+            currentSeasonFilter = e.target.value;
+            visibleCount = 24;
+            renderCatalog();
+        });
+
+        document.getElementById('search-input').addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderCatalog();
+        });
+
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeDetailModal();
+                closeBagModal();
+            }
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('header-logo-box').innerHTML = renderLogoHTML();
+            document.getElementById('hero-logo-visual').innerHTML = renderLogoHTML();
+            document.getElementById('display-order-phone').textContent = `Sifariş: ${SITE_CONFIG.orderPhoneDisplay}`;
+            document.getElementById('display-support-phone').textContent = `Dəstək: ${SITE_CONFIG.supportPhoneDisplay}`;
+
+            const samplePerfume = catalogWithSeason.find(p => p.id === 46) || catalogWithSeason[0];
+            document.getElementById('hero-bottle-showcase').innerHTML = generateFlaconSVG(samplePerfume);
+
+            loadBag();
+            renderSeasonShowcase();
+            renderCatalog();
+        });
+    </script>
+</body>
+</html>
